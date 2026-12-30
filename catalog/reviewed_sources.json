@@ -1,0 +1,372 @@
+{
+  "reopened": {
+    "Lcac9a38852": {
+      "title": "Toward a Telugu Question Answering Dataset for Agricultural IR to Serve Marginal Farmers in Drought-Prone Rayalaseema: A Gap Analysis and Roadmap",
+      "doi": "10.1145/3805712.3808521",
+      "pages": "5270-5272",
+      "programme": "https://sigir2026.org/program.html#o-W3-courtyard-1-2",
+      "dblp": "https://dblp.org/rec/conf/sigir/JoshiS26",
+      "abstract_sha256": "289cbe454faafbc311c12c08bd0d7b7dc93142f789cc861cdc0bd9b8ecae4b70",
+      "action": "no_signal"
+    },
+    "L40d486025c": {
+      "title": "Morphology-Aware Retrieval for Low-Resource Environments: Advancing Information Retrieval for Shona Language",
+      "doi": "10.1145/3805712.3808522",
+      "pages": "5293-5296",
+      "programme": "https://sigir2026.org/program.html#o-H1-eureka-3",
+      "dblp": "https://dblp.org/rec/conf/sigir/MukandeOM26",
+      "abstract_sha256": "0bb756bbae9092677f45a84bc4084ca52bf66723a7c2e8e06de3fbe73ccda481",
+      "action": "no_signal"
+    },
+    "L8afff1e399": {
+      "title": "Graph-Enhanced Sentence Retrieval for Multi-Document Summarization in Low-Resource Languages",
+      "doi": "10.1145/3805712.3808523",
+      "pages": "5281-5284",
+      "programme": "https://sigir2026.org/program.html#o-W3-courtyard-1-2",
+      "dblp": "https://dblp.org/rec/conf/sigir/LeDL26",
+      "abstract_sha256": "fdeff7d45d5945da679bf99a9eaa7cbe9f92bbafebce1b2701b42019f50b31d2",
+      "action": "optional_review"
+    },
+    "L23021f394c": {
+      "title": "Detectability and Evaluation Risks of LLM-Generated Answers in Low-Resource Swahili Agricultural Information Retrieval",
+      "doi": "10.1145/3805712.3808524",
+      "pages": "5285-5288",
+      "programme": "https://sigir2026.org/program.html#o-H2-eureka-3",
+      "dblp": "https://dblp.org/rec/conf/sigir/MagingaI26",
+      "abstract_sha256": "e7747fd423c135e96fe99d595d9e39cfb9d166db8cf88b97b80a8fa7fdae86db",
+      "action": "candidate"
+    },
+    "L0cb3ddf3e0": {
+      "title": "Building Foundations for Information Retrieval in Extremely Low-Resource Ethnic Languages: Evidence from Tanzania",
+      "doi": "10.1145/3805712.3808525",
+      "pages": "5304-5307",
+      "programme": "https://sigir2026.org/program.html#o-H2-eureka-3",
+      "dblp": "https://dblp.org/rec/conf/sigir/TelemalaNLNIM26",
+      "abstract_sha256": "53ba58506e20c8e6c6e4779d92705c1a2eaf066fe939e00a5102050ff08c325a",
+      "action": "no_signal"
+    },
+    "L97a970c987": {
+      "title": "ViCSR: A Large-scale Benchmark and Lightweight Two-Stage Framework for Vietnamese Case-to-Statute Retrieval",
+      "doi": "10.1145/3805712.3808526",
+      "pages": "5301-5303",
+      "programme": "https://sigir2026.org/program.html#o-W3-courtyard-1-2",
+      "dblp": "https://dblp.org/rec/conf/sigir/NguyenNNLV26",
+      "abstract_sha256": "a6943587b30a6ab8d629d0173abcbc4ed385597794d7b770b6f0dd5a40bc2349",
+      "action": "no_signal"
+    },
+    "L91e2f23021": {
+      "title": "Offline-First Information Retrieval for Curriculum-Aligned STEM Resources in Low-Resource Namibian Schools",
+      "doi": "10.1145/3805712.3808527",
+      "pages": "5297-5300",
+      "programme": "https://sigir2026.org/program.html#o-H3-courtyard-1-2",
+      "dblp": "https://dblp.org/rec/conf/sigir/MuntuumoLI26",
+      "abstract_sha256": "0ccf962ad48efcd2123936b61ae3c72c6d6c0b3bbfb405a3af4b447b172c1918",
+      "action": "no_signal"
+    },
+    "L4ba54ee58e": {
+      "title": "Speak Beyond English: Multilingual Prompts Improve Query Classification in Small Language Models",
+      "doi": "10.1145/3805712.3808528",
+      "pages": "5263-5265",
+      "programme": "https://sigir2026.org/program.html#o-W3-courtyard-1-2",
+      "dblp": "https://dblp.org/rec/conf/sigir/BanerjeeBJ26",
+      "abstract_sha256": "48e98b22aa760bca4fcf7ad3da45df829ef9343a0f8a4091f54f1f03408136f1",
+      "action": "optional_review"
+    },
+    "L331304c5f1": {
+      "title": "Bridging the Language Gap in Text-to-SQL: Adapting LLMs for Chichewa in a Low-Resource Setting",
+      "doi": "10.1145/3805712.3808529",
+      "pages": "5266-5269",
+      "programme": "https://sigir2026.org/program.html#o-W3-courtyard-1-2",
+      "dblp": "https://dblp.org/rec/conf/sigir/EzeMM26",
+      "abstract_sha256": "6e2ba2cd2412ecdd267b9a6ba357fc486fffaf738481bc0ea3551584aa2188df",
+      "action": "candidate"
+    },
+    "Leab2b0b4fe": {
+      "title": "From Translation to Retrieval: Evaluating LLM-Based Information Retrieval for Hausa and Fongbe",
+      "doi": "10.1145/3805712.3808531",
+      "pages": "5259-5262",
+      "programme": "https://sigir2026.org/program.html#o-H1-eureka-3",
+      "dblp": "https://dblp.org/rec/conf/sigir/AdjoviEM26",
+      "abstract_sha256": "3f9d53838a0442da55fbf5859741d877e478ab82c5713fd9b75ca2b7ca20381e",
+      "action": "candidate"
+    },
+    "Ld8d5893817": {
+      "title": "Improving Amharic Information Retrieval with Translative and Multi-Agent Debate Retrieval Augmented Generation",
+      "doi": "10.1145/3805712.3808532",
+      "pages": "5273-5276",
+      "programme": "https://sigir2026.org/program.html#o-H2-eureka-3",
+      "dblp": "https://dblp.org/rec/conf/sigir/JotieM26",
+      "abstract_sha256": "7ea797a20027edaa6625c5862b554bf35fc4adb7a49b4728bc6d9e2750b34c65",
+      "action": "candidate"
+    },
+    "L8db4f63349": {
+      "title": "Towards Building a Standard Benchmark for Low-Resource Nepali Information Retrieval",
+      "doi": "10.1145/3805712.3808533",
+      "pages": "5256-5258",
+      "programme": "https://sigir2026.org/program.html#o-W3-courtyard-1-2",
+      "dblp": "https://dblp.org/rec/conf/sigir/AcharyaB26",
+      "abstract_sha256": "77bb192ed000276ae95aedc1b5d9d46652ce1c4d05f0f03f4abd65d39940f827",
+      "action": "no_signal"
+    },
+    "L7889e17222": {
+      "title": "Local Information Access in Marathi: Evaluating LLM-Native Web Retrieval in a Low-Resource Environment",
+      "doi": "10.1145/3805712.3808534",
+      "pages": "5277-5280",
+      "programme": "https://sigir2026.org/program.html#o-H3-courtyard-1-2",
+      "dblp": "https://dblp.org/rec/conf/sigir/Kale26",
+      "abstract_sha256": "6513be7f9e9f342b3b7664173c629a8bb55c9077641e4053857197d69df003c3",
+      "action": "candidate"
+    },
+    "Le5b685ce9e": {
+      "title": "Retrieval for User-Centered Translation: Lessons from RAG-based Tools for Low-Resource Domains",
+      "doi": "10.1145/3805712.3808535",
+      "pages": "5289-5292",
+      "programme": "https://sigir2026.org/program.html#o-H3-courtyard-1-2",
+      "dblp": "https://dblp.org/rec/conf/sigir/MerxV26",
+      "abstract_sha256": "aedfb4fee3dcbdc0d49e1ee06f59dab0f15d4d687033a647934020ffbb22eaec",
+      "action": "candidate"
+    }
+  },
+  "candidates": [
+    {
+      "title": "Personalized Generation In Large Model Era: A Survey",
+      "authors": [
+        "Yiyan Xu",
+        "Jinghao Zhang",
+        "Alireza Salemi",
+        "Xinting Hu",
+        "Wenjie Wang",
+        "Fuli Feng",
+        "Hamed Zamani",
+        "Xiangnan He",
+        "Tat-Seng Chua"
+      ],
+      "venue": "ACL",
+      "year": 2025,
+      "source": "https://aclanthology.org/2025.acl-long.1201/",
+      "pdfs": [
+        "https://aclanthology.org/2025.acl-long.1201.pdf",
+        "https://arxiv.org/pdf/2503.02614"
+      ],
+      "doi": "10.18653/v1/2025.acl-long.1201",
+      "track": "Long Papers",
+      "evidence": "https://aclanthology.org/2025.acl-long/",
+      "confidence": "review",
+      "arxiv": "2503.02614",
+      "preprint_title": "Personalized Generation In Large Model Era: A Survey",
+      "preprint_match": {
+        "similarity": 1.0,
+        "shared_authors": 9
+      },
+      "supplement_evidence": [
+        {
+          "pdf": "https://aclanthology.org/2025.acl-long.1201.pdf",
+          "source": "https://aclanthology.org/2025.acl-long.1201/",
+          "landing": "https://aclanthology.org/2025.acl-long.1201/",
+          "method": "Matching title and authors in published record and manuscript"
+        },
+        {
+          "pdf": "https://arxiv.org/pdf/2503.02614",
+          "source": "https://aclanthology.org/2025.acl-long.1201/",
+          "landing": "https://arxiv.org/abs/2503.02614",
+          "method": "Matching title and authors in published record and manuscript"
+        }
+      ],
+      "abstract_sha256": "7395f91274c401104bff26a80335364a2ec38a07a339edc57671d7c2ae80f5c4"
+    },
+    {
+      "title": "UNK-VQA: A Dataset and a Probe Into the Abstention Ability of Multi-Modal Large Models",
+      "authors": [
+        "Yangyang Guo",
+        "Fangkai Jiao",
+        "Zhiqi Shen",
+        "Liqiang Nie",
+        "Mohan S. Kankanhalli"
+      ],
+      "venue": "TPAMI",
+      "year": 2024,
+      "source": "https://doi.org/10.1109/TPAMI.2024.3437288",
+      "pdfs": [
+        "https://arxiv.org/pdf/2310.10942"
+      ],
+      "doi": "10.1109/TPAMI.2024.3437288",
+      "track": "Journal",
+      "dblp": "https://dblp.org/rec/journals/pami/GuoJSNK24",
+      "volume": "46",
+      "issue": "12",
+      "evidence": "https://dblp.org/db/journals/pami/pami46.html",
+      "confidence": "review",
+      "arxiv": "2310.10942",
+      "abstract_source": "https://hongsong-wang.github.io/TPAMI2024/",
+      "preprint_title": "UNK-VQA: A Dataset and a Probe into the Abstention Ability of Multi-modal Large Models",
+      "preprint_match": {
+        "similarity": 1.0,
+        "shared_authors": 4
+      },
+      "supplement_evidence": [
+        {
+          "pdf": "https://arxiv.org/pdf/2310.10942",
+          "source": "https://doi.org/10.1109/TPAMI.2024.3437288",
+          "landing": "https://arxiv.org/abs/2310.10942v6",
+          "method": "Matching title and authors in published record and manuscript",
+          "statement": "The arXiv v6 record indicates acceptance by TPAMI. The first four author names match exactly, and the final name omits a middle initial."
+        }
+      ],
+      "abstract_sha256": "e6909cc11468e13c04014a9f50ed22e2154ccecd5c830f2d50ab9c07c055c79f"
+    },
+    {
+      "title": "A Survey on Autonomy-Induced Security Risks in Large Model-Based Agents",
+      "authors": [
+        "Hang Su",
+        "Jun Luo",
+        "Chang Liu",
+        "Xiao Yang",
+        "Yichi Zhang",
+        "Yinpeng Dong",
+        "Jun Zhu"
+      ],
+      "venue": "TPAMI",
+      "year": 2026,
+      "source": "https://doi.org/10.1109/TPAMI.2026.3688650",
+      "pdfs": [
+        "https://arxiv.org/pdf/2506.23844"
+      ],
+      "doi": "10.1109/TPAMI.2026.3688650",
+      "track": "Journal",
+      "dblp": "https://dblp.org/rec/journals/pami/SuLLYZDZ26",
+      "volume": "48",
+      "issue": "10",
+      "evidence": "https://dblp.org/db/journals/pami/pami48.html",
+      "confidence": "review",
+      "arxiv": "2506.23844",
+      "preprint_title": "A Survey on Autonomy-Induced Security Risks in Large Model-Based Agents",
+      "preprint_match": {
+        "similarity": 1.0,
+        "shared_authors": 7
+      },
+      "supplement_evidence": [
+        {
+          "pdf": "https://arxiv.org/pdf/2506.23844",
+          "source": "https://doi.org/10.1109/TPAMI.2026.3688650",
+          "landing": "https://arxiv.org/abs/2506.23844",
+          "method": "Matching title and authors in published record and manuscript"
+        }
+      ]
+    },
+    {
+      "title": "Detectability and Evaluation Risks of LLM-Generated Answers in Low-Resource Swahili Agricultural Information Retrieval",
+      "authors": [
+        "Theofrida J. Maginga",
+        "Farian S. Ishengoma"
+      ],
+      "venue": "SIGIR",
+      "year": 2026,
+      "source": "https://doi.org/10.1145/3805712.3808524",
+      "pdfs": [
+        "https://dl.acm.org/doi/pdf/10.1145/3805712.3808524"
+      ],
+      "doi": "10.1145/3805712.3808524",
+      "track": "Low-Resource",
+      "dblp": "https://dblp.org/rec/conf/sigir/MagingaI26",
+      "evidence": "https://sigir2026.org/program.html",
+      "confidence": "high",
+      "abstract_sha256": "e7747fd423c135e96fe99d595d9e39cfb9d166db8cf88b97b80a8fa7fdae86db"
+    },
+    {
+      "title": "Bridging the Language Gap in Text-to-SQL: Adapting LLMs for Chichewa in a Low-Resource Setting",
+      "authors": [
+        "John Emeka Eze",
+        "Dunstan Matekenya",
+        "Evance Mathewe"
+      ],
+      "venue": "SIGIR",
+      "year": 2026,
+      "source": "https://doi.org/10.1145/3805712.3808529",
+      "pdfs": [
+        "https://dl.acm.org/doi/pdf/10.1145/3805712.3808529"
+      ],
+      "doi": "10.1145/3805712.3808529",
+      "track": "Low-Resource",
+      "dblp": "https://dblp.org/rec/conf/sigir/EzeMM26",
+      "evidence": "https://sigir2026.org/program.html",
+      "confidence": "high",
+      "abstract_sha256": "6e2ba2cd2412ecdd267b9a6ba357fc486fffaf738481bc0ea3551584aa2188df"
+    },
+    {
+      "title": "From Translation to Retrieval: Evaluating LLM-Based Information Retrieval for Hausa and Fongbe",
+      "authors": [
+        "Mahounan Pericles Adjovi",
+        "Roald Eiselen",
+        "Prasenjit Mitra"
+      ],
+      "venue": "SIGIR",
+      "year": 2026,
+      "source": "https://doi.org/10.1145/3805712.3808531",
+      "pdfs": [
+        "https://dl.acm.org/doi/pdf/10.1145/3805712.3808531"
+      ],
+      "doi": "10.1145/3805712.3808531",
+      "track": "Low-Resource",
+      "dblp": "https://dblp.org/rec/conf/sigir/AdjoviEM26",
+      "evidence": "https://sigir2026.org/program.html",
+      "confidence": "high",
+      "abstract_sha256": "3f9d53838a0442da55fbf5859741d877e478ab82c5713fd9b75ca2b7ca20381e"
+    },
+    {
+      "title": "Improving Amharic Information Retrieval with Translative and Multi-Agent Debate Retrieval Augmented Generation",
+      "authors": [
+        "Abel Jotie",
+        "Prasenjit Mitra"
+      ],
+      "venue": "SIGIR",
+      "year": 2026,
+      "source": "https://doi.org/10.1145/3805712.3808532",
+      "pdfs": [
+        "https://dl.acm.org/doi/pdf/10.1145/3805712.3808532"
+      ],
+      "doi": "10.1145/3805712.3808532",
+      "track": "Low-Resource",
+      "dblp": "https://dblp.org/rec/conf/sigir/JotieM26",
+      "evidence": "https://sigir2026.org/program.html",
+      "confidence": "high",
+      "abstract_sha256": "7ea797a20027edaa6625c5862b554bf35fc4adb7a49b4728bc6d9e2750b34c65"
+    },
+    {
+      "title": "Local Information Access in Marathi: Evaluating LLM-Native Web Retrieval in a Low-Resource Environment",
+      "authors": [
+        "Sahil Kale"
+      ],
+      "venue": "SIGIR",
+      "year": 2026,
+      "source": "https://doi.org/10.1145/3805712.3808534",
+      "pdfs": [
+        "https://dl.acm.org/doi/pdf/10.1145/3805712.3808534"
+      ],
+      "doi": "10.1145/3805712.3808534",
+      "track": "Low-Resource",
+      "dblp": "https://dblp.org/rec/conf/sigir/Kale26",
+      "evidence": "https://sigir2026.org/program.html",
+      "confidence": "high",
+      "abstract_sha256": "6513be7f9e9f342b3b7664173c629a8bb55c9077641e4053857197d69df003c3"
+    },
+    {
+      "title": "Retrieval for User-Centered Translation: Lessons from RAG-based Tools for Low-Resource Domains",
+      "authors": [
+        "Raphael Merx",
+        "Ekaterina Vylomova"
+      ],
+      "venue": "SIGIR",
+      "year": 2026,
+      "source": "https://doi.org/10.1145/3805712.3808535",
+      "pdfs": [
+        "https://dl.acm.org/doi/pdf/10.1145/3805712.3808535"
+      ],
+      "doi": "10.1145/3805712.3808535",
+      "track": "Low-Resource",
+      "dblp": "https://dblp.org/rec/conf/sigir/MerxV26",
+      "evidence": "https://sigir2026.org/program.html",
+      "confidence": "high",
+      "abstract_sha256": "aedfb4fee3dcbdc0d49e1ee06f59dab0f15d4d687033a647934020ffbb22eaec"
+    }
+  ]
+}

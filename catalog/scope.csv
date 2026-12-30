@@ -1,0 +1,296 @@
+﻿venue,year,kind,directory,scanned,out_of_scope,retracted,source_duplicate,with_abstract,high,medium,review,with_link,with_arxiv,scope,candidates,included,alternate_included,included_high,included_medium,included_review,queued,no_pdf_link,restricted_route,failed_download,awaiting_review,relevance,title_or_author,no_figure,no_accepted_frame,out_of_domain,manual_review,duplicate,withdrawn,papers,figures,methods,poster,slides,pages,author_pdf
+AAAI,2024,conference,https://dblp.org/db/conf/aaai/,2581,64,0,0,2517,105,50,87,242,179,proceedings or journal index,242,140,0,99,28,13,98,0,0,1,0,1,0,0,0,0,2,0,0,140,627,103,0,0,0,0
+AAAI,2025,conference,https://dblp.org/db/conf/aaai/,3239,60,0,0,3179,397,145,128,670,470,proceedings or journal index,670,275,0,272,2,1,383,0,0,0,0,0,0,2,0,8,1,1,0,275,1226,220,1,0,0,1
+AAAI,2026,conference,https://dblp.org/db/conf/aaai/,4436,19,0,0,4363,902,396,295,1593,1044,proceedings or journal index,1593,410,0,396,12,2,1168,0,0,0,0,1,0,1,0,10,3,0,0,410,1810,341,0,1,16,2
+AAAI,2027,conference,https://dblp.org/db/conf/aaai/,18,0,0,0,0,18,0,0,18,17,early public records with dated evidence,18,18,0,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,110,17,0,0,0,18
+ACL,2024,conference,https://dblp.org/db/conf/acl/,940,0,0,0,939,437,163,94,694,545,ACL Anthology main long and short papers,694,193,0,182,10,1,499,0,0,0,0,0,0,2,0,0,0,0,0,193,1475,128,2,0,0,1
+ACL,2025,conference,https://dblp.org/db/conf/acl/,1699,0,0,0,1699,870,345,177,1392,1041,ACL Anthology main long and short papers,1392,269,0,241,23,5,1118,0,0,0,0,0,0,1,0,4,0,0,0,269,2301,197,0,0,0,1
+ACL,2026,conference,https://dblp.org/db/conf/acl/,2296,0,0,0,2295,1129,621,236,1986,1346,ACL Anthology main long and short papers,1986,300,0,279,18,3,1679,0,0,1,0,0,0,0,0,6,0,0,0,300,2696,251,1,1,12,1
+ACM MM,2024,conference,https://dblp.org/db/conf/mm/,1237,83,0,0,0,52,0,39,91,59,partial abstract or track evidence,91,8,0,8,0,0,51,0,32,0,0,0,0,0,0,0,0,0,0,8,74,7,0,0,0,8
+ACM MM,2025,conference,https://dblp.org/db/conf/mm/,1620,335,0,0,0,115,0,87,202,120,partial abstract or track evidence,202,14,0,14,0,0,105,0,81,0,0,0,0,0,0,1,1,0,0,14,116,12,0,0,0,14
+ACM MM,2026,conference,https://dblp.org/db/conf/mm/,1703,2,0,0,1701,244,178,179,583,316,partial abstract or track evidence,601,29,0,29,0,0,287,18,265,0,0,0,0,0,0,2,0,0,0,29,244,28,0,0,0,29
+ACM SIGOPS ATC,2026,conference,https://dblp.org/db/conf/usenix/,135,0,0,0,0,29,0,7,6,6,partial abstract or track evidence,36,2,0,2,0,0,4,30,0,0,0,0,0,0,0,0,0,0,0,2,32,2,0,0,0,2
+AI,2024,journal,https://dblp.org/db/journals/ai/,112,1,0,0,0,1,0,3,1,1,journal volume snapshot,4,1,0,1,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,1,8,0,0,0,0,1
+AI,2025,journal,https://dblp.org/db/journals/ai/,103,0,0,0,0,1,0,2,2,2,journal volume snapshot,3,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,5,1,0,0,0,1
+AI,2026,journal,https://dblp.org/db/journals/ai/,98,0,0,0,0,4,0,1,2,2,journal volume snapshot,5,1,0,1,0,0,1,3,0,0,0,0,0,0,0,0,0,0,0,1,7,1,0,0,0,1
+ASE,2024,conference,https://dblp.org/db/conf/kbse/,298,123,0,0,0,36,0,10,46,27,partial abstract or track evidence,46,7,0,7,0,0,21,0,18,0,0,0,0,0,0,0,0,0,0,7,47,6,0,0,0,7
+ASE,2025,conference,https://dblp.org/db/conf/kbse/,449,150,0,0,0,93,0,9,60,59,partial abstract or track evidence,102,8,0,8,0,0,51,42,0,0,0,0,0,0,0,1,0,0,0,8,38,6,0,0,0,8
+ASE,2026,conference,https://dblp.org/db/conf/kbse/,263,0,0,0,0,70,0,14,84,54,partial abstract or track evidence,84,6,0,6,0,0,48,0,30,0,0,0,0,0,0,0,0,0,0,6,26,4,0,0,0,6
+ASPLOS,2024,conference,https://dblp.org/db/conf/asplos/,198,4,0,0,0,6,0,1,7,4,partial abstract or track evidence,7,2,0,2,0,0,2,0,3,0,0,0,0,0,0,0,0,0,0,2,22,2,0,0,0,2
+ASPLOS,2025,conference,https://dblp.org/db/conf/asplos/,179,2,0,0,0,20,0,5,25,16,partial abstract or track evidence,25,4,0,4,0,0,12,0,9,0,0,0,0,0,0,0,0,0,0,4,48,4,0,0,0,4
+ASPLOS,2026,conference,https://dblp.org/db/conf/asplos/,155,3,0,0,0,27,0,4,31,13,partial abstract or track evidence,31,6,0,6,0,0,7,0,18,0,0,0,0,0,0,0,0,0,0,6,100,6,0,0,0,6
+Bioinformatics,2024,journal,https://dblp.org/db/journals/bioinformatics/,742,10,0,0,0,10,0,19,4,4,journal volume snapshot,29,1,0,1,0,0,3,25,0,0,0,0,0,0,0,0,0,0,0,1,7,1,0,0,0,1
+Bioinformatics,2025,journal,https://dblp.org/db/journals/bioinformatics/,662,8,0,0,0,15,0,24,4,4,journal volume snapshot,39,1,0,1,0,0,3,35,0,0,0,0,0,0,0,0,0,0,0,1,6,0,0,0,0,1
+Bioinformatics,2026,journal,https://dblp.org/db/journals/bioinformatics/,791,18,0,0,0,18,0,25,2,2,journal volume snapshot,43,1,0,1,0,0,1,41,0,0,0,0,0,0,0,0,0,0,0,1,6,1,0,0,0,1
+CAV,2024,conference,https://dblp.org/db/conf/cav/,69,0,0,0,0,2,0,0,2,2,partial abstract or track evidence,2,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,5,2,0,0,0,2
+CAV,2025,conference,https://dblp.org/db/conf/cav/,79,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CAV,2026,conference,https://dblp.org/db/conf/cav/,82,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CCS,2024,conference,https://dblp.org/db/conf/ccs/,418,90,0,0,0,16,0,6,22,19,partial abstract or track evidence,22,2,0,2,0,0,17,0,3,0,0,0,0,0,0,0,0,0,0,2,30,2,0,0,0,2
+CCS,2025,conference,https://dblp.org/db/conf/ccs/,395,79,0,0,0,19,0,8,27,20,partial abstract or track evidence,27,2,0,2,0,0,18,0,7,0,0,0,0,0,0,0,0,0,0,2,45,2,0,0,0,2
+CCS,2026,conference,https://dblp.org/db/conf/ccs/,486,0,0,0,0,52,0,9,59,33,partial abstract or track evidence,61,3,0,3,0,0,30,2,26,0,0,0,0,0,0,0,0,0,0,3,23,2,0,0,0,3
+CHI,2024,conference,https://dblp.org/db/conf/chi/,1705,648,0,0,0,66,0,33,99,66,partial abstract or track evidence,99,11,0,11,0,0,55,0,33,0,0,0,0,0,0,0,0,0,0,11,76,9,0,0,0,11
+CHI,2025,conference,https://dblp.org/db/conf/chi/,2168,919,0,0,0,102,0,53,155,83,partial abstract or track evidence,155,9,0,9,0,0,73,0,72,0,0,0,0,1,0,0,0,0,0,9,62,8,0,0,0,9
+CHI,2026,conference,https://dblp.org/db/conf/chi/,2707,1005,0,0,0,155,0,78,233,126,partial abstract or track evidence,233,13,0,13,0,0,112,0,107,0,0,0,0,1,0,0,0,0,0,13,126,9,0,0,0,13
+CRYPTO,2024,conference,https://dblp.org/db/conf/crypto/,143,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CRYPTO,2025,conference,https://dblp.org/db/conf/crypto/,156,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CRYPTO,2026,conference,https://dblp.org/db/conf/crypto/,189,0,0,0,0,0,0,1,1,1,partial abstract or track evidence,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+CSCW,2024,conference,https://dblp.org/db/conf/cscw/,383,2,0,0,0,5,0,7,12,3,partial abstract or track evidence,12,1,0,1,0,0,2,0,9,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1
+CSCW,2025,conference,https://dblp.org/db/conf/cscw/,525,3,0,0,0,32,0,17,49,35,partial abstract or track evidence,49,3,0,3,0,0,32,0,14,0,0,0,0,0,0,0,0,0,0,3,14,2,0,0,0,3
+CSCW,2026,conference,https://dblp.org/db/conf/cscw/,196,3,0,0,0,13,0,9,22,14,partial abstract or track evidence,22,2,0,2,0,0,12,0,8,0,0,0,0,0,0,0,0,0,0,2,20,1,0,0,0,2
+CVPR,2024,conference,https://dblp.org/db/conf/cvpr/,3533,818,0,0,2605,139,74,118,331,292,partial abstract or track evidence,331,19,0,19,0,0,271,0,39,0,0,0,0,0,0,0,2,0,0,19,190,19,3,0,0,19
+CVPR,2025,conference,https://dblp.org/db/conf/cvpr/,3543,672,0,0,2781,280,161,169,610,536,partial abstract or track evidence,610,31,0,31,0,0,504,0,74,0,0,1,0,0,0,0,0,0,0,31,248,26,9,2,24,31
+CVPR,2026,conference,https://dblp.org/db/conf/cvpr/,4042,0,0,0,4042,519,397,375,1291,1033,partial abstract or track evidence,1291,39,0,39,0,0,994,0,257,1,0,0,0,0,0,0,0,0,0,39,391,36,0,0,0,39
+DAC,2024,conference,https://dblp.org/db/conf/dac/,356,33,0,0,0,13,0,7,20,8,partial abstract or track evidence,20,3,0,3,0,0,5,0,12,0,0,0,0,0,0,0,0,0,0,3,9,3,0,0,0,3
+DAC,2025,conference,https://dblp.org/db/conf/dac/,458,40,0,0,0,45,0,7,21,21,partial abstract or track evidence,52,3,0,3,0,0,18,31,0,0,0,0,0,0,0,0,0,0,0,3,27,3,0,0,0,3
+DAC,2026,conference,https://dblp.org/db/conf/dac/,594,51,0,0,0,85,0,23,108,49,partial abstract or track evidence,108,6,0,6,0,0,43,0,59,0,0,0,0,0,0,0,0,0,0,6,53,5,0,0,0,6
+EUROCRYPT,2024,conference,https://dblp.org/db/conf/eurocrypt/,105,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+EUROCRYPT,2025,conference,https://dblp.org/db/conf/eurocrypt/,123,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+EUROCRYPT,2026,conference,https://dblp.org/db/conf/eurocrypt/,142,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+EuroSys,2024,conference,https://dblp.org/db/conf/eurosys/,71,0,0,0,0,1,0,1,2,1,partial abstract or track evidence,2,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,10,1,0,0,0,1
+EuroSys,2025,conference,https://dblp.org/db/conf/eurosys/,85,0,0,0,0,9,0,2,11,7,partial abstract or track evidence,11,3,0,3,0,0,4,0,4,0,0,0,0,0,0,0,0,0,0,3,48,2,0,0,0,3
+EuroSys,2026,conference,https://dblp.org/db/conf/eurosys/,138,1,0,0,0,23,0,4,27,14,partial abstract or track evidence,27,4,0,4,0,0,10,0,13,0,0,0,0,0,0,0,0,0,0,4,68,4,0,0,0,4
+FAST,2024,conference,https://dblp.org/db/conf/fast/,22,0,0,0,22,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+FAST,2025,conference,https://dblp.org/db/conf/fast/,36,0,0,0,36,2,0,1,2,0,partial abstract or track evidence,3,2,0,2,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,2,40,2,0,2,57,0
+FAST,2026,conference,https://dblp.org/db/conf/fast/,44,0,0,0,44,4,2,1,5,1,partial abstract or track evidence,7,5,0,4,1,0,0,2,0,0,0,0,0,0,0,0,0,0,0,5,76,5,0,2,52,1
+FM,2024,conference,https://dblp.org/db/conf/fm/,67,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+FM,2025,conference,https://dblp.org/db/conf/fm/,0,0,0,0,0,0,0,0,0,0,off year,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+FM,2026,conference,https://dblp.org/db/conf/fm/,68,0,0,0,0,3,0,1,3,3,partial abstract or track evidence,4,1,0,1,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,1,4,0,0,0,0,1
+FOCS,2024,conference,https://dblp.org/db/conf/focs/,133,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+FOCS,2025,conference,https://dblp.org/db/conf/focs/,136,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+FOCS,2026,conference,https://dblp.org/db/conf/focs/,174,0,0,0,0,1,0,0,1,1,partial abstract or track evidence,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,0,0,0,0,1
+FSE,2024,conference,https://dblp.org/db/conf/sigsoft/,121,0,0,0,121,23,5,9,37,21,partial abstract or track evidence,37,4,0,4,0,0,17,0,16,0,0,0,0,0,0,0,0,0,0,4,18,2,0,0,0,4
+FSE,2025,conference,https://dblp.org/db/conf/sigsoft/,132,0,0,0,132,30,13,15,58,27,partial abstract or track evidence,58,3,0,3,0,0,24,0,31,0,0,0,0,0,0,0,0,0,0,3,17,3,0,0,0,3
+FSE,2026,conference,https://dblp.org/db/conf/sigsoft/,212,1,0,0,211,62,40,23,125,61,partial abstract or track evidence,125,6,0,6,0,0,55,0,64,0,0,0,0,0,0,0,0,0,0,6,31,6,0,0,0,6
+HPCA,2024,conference,https://dblp.org/db/conf/hpca/,81,3,0,0,0,2,0,0,1,1,partial abstract or track evidence,2,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,17,1,0,0,0,1
+HPCA,2025,conference,https://dblp.org/db/conf/hpca/,121,3,0,0,0,12,0,0,7,7,partial abstract or track evidence,12,2,0,2,0,0,5,5,0,0,0,0,0,0,0,0,0,0,0,2,27,2,0,0,0,2
+HPCA,2026,conference,https://dblp.org/db/conf/hpca/,122,0,0,0,0,21,0,2,9,9,partial abstract or track evidence,23,2,0,2,0,0,7,14,0,0,0,0,0,0,0,0,0,0,0,2,36,2,0,0,0,2
+HPDC,2024,conference,https://dblp.org/db/conf/hpdc/,47,21,0,0,0,2,0,0,2,2,partial abstract or track evidence,2,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,11,0,0,0,0,1
+HPDC,2025,conference,https://dblp.org/db/conf/hpdc/,52,21,0,0,0,1,0,0,1,0,partial abstract or track evidence,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+HPDC,2026,conference,https://dblp.org/db/conf/hpdc/,94,32,0,0,0,8,0,1,9,4,partial abstract or track evidence,9,1,0,1,0,0,3,0,5,0,0,0,0,0,0,0,0,0,0,1,13,1,0,0,0,1
+IANDC,2024,journal,https://dblp.org/db/journals/iandc/,75,0,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+IANDC,2025,journal,https://dblp.org/db/journals/iandc/,100,1,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+IANDC,2026,journal,https://dblp.org/db/journals/iandc/,98,1,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ICCV,2024,conference,https://dblp.org/db/conf/iccv/,0,0,0,0,0,0,0,0,0,0,off year,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ICCV,2025,conference,https://dblp.org/db/conf/iccv/,3496,803,0,0,2533,239,161,206,602,504,partial abstract or track evidence,606,31,0,31,0,0,472,4,98,0,0,0,0,0,0,0,1,0,0,31,297,27,6,1,11,31
+ICCV,2026,conference,https://dblp.org/db/conf/iccv/,0,0,0,0,0,0,0,0,0,0,off year,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ICDE,2024,conference,https://dblp.org/db/conf/icde/,562,162,0,0,115,6,1,2,7,7,partial abstract or track evidence,9,3,0,3,0,0,4,2,0,0,0,0,0,0,0,0,0,0,0,3,25,3,0,0,0,3
+ICDE,2025,conference,https://dblp.org/db/conf/icde/,439,113,0,0,87,18,0,6,12,12,partial abstract or track evidence,24,4,0,4,0,0,7,12,0,0,0,0,0,0,0,1,0,0,0,4,35,4,0,0,0,4
+ICDE,2026,conference,https://dblp.org/db/conf/icde/,393,97,0,0,93,29,8,9,29,29,partial abstract or track evidence,46,6,0,6,0,0,23,17,0,0,0,0,0,0,0,0,0,0,0,6,55,6,0,0,0,6
+ICDE,2027,conference,https://icde2027.github.io/accepted-papers.html,127,0,0,0,0,12,0,0,12,12,research papers with dated public versions and conference evidence,12,12,0,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,96,12,0,0,0,12
+ICLR,2024,conference,https://dblp.org/db/conf/iclr/,2260,0,0,0,2260,375,104,79,558,468,proceedings or journal index,558,120,0,120,0,0,432,0,0,1,0,0,0,0,0,3,2,0,0,120,1198,65,39,13,231,0
+ICLR,2025,conference,https://dblp.org/db/conf/iclr/,3703,0,0,0,3703,942,317,200,1459,1139,proceedings or journal index,1459,174,0,170,3,1,1273,0,0,1,0,0,0,1,0,6,3,1,0,174,1863,106,59,14,255,0
+ICLR,2026,conference,https://dblp.org/db/conf/iclr/,5351,1,0,0,5350,1378,837,414,2629,2163,proceedings or journal index,2629,217,0,215,1,1,2399,0,0,0,0,1,0,0,0,12,0,0,0,217,2335,173,67,13,175,2
+ICLR,2027,conference,https://dblp.org/db/conf/iclr/,26,0,0,0,0,23,3,0,26,26,early public records with dated evidence,26,26,0,23,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,26,240,18,0,0,0,26
+ICML,2024,conference,https://dblp.org/db/conf/icml/,2610,0,0,0,2610,363,115,87,565,465,proceedings or journal index,565,156,0,156,0,0,397,0,0,1,0,0,0,0,0,5,6,0,0,156,1656,90,54,5,124,1
+ICML,2025,conference,https://dblp.org/db/conf/icml/,3330,0,0,0,3330,665,212,191,1068,826,proceedings or journal index,1068,202,0,196,6,0,845,0,0,0,0,3,0,4,0,8,6,0,0,202,2043,129,66,9,133,2
+ICML,2026,conference,https://dblp.org/db/conf/icml/,6552,0,0,0,6552,1795,740,465,3000,2209,proceedings or journal index,3000,316,0,292,23,1,2660,0,0,2,0,0,0,0,0,22,0,0,0,316,3198,219,72,17,185,1
+ICSE,2024,conference,https://dblp.org/db/conf/icse/,540,306,0,0,0,22,0,10,32,23,partial abstract or track evidence,32,3,0,3,0,0,20,0,8,1,0,0,0,0,0,0,0,0,0,3,26,3,0,0,0,3
+ICSE,2025,conference,https://dblp.org/db/conf/icse/,412,167,0,0,0,59,0,9,52,50,partial abstract or track evidence,68,12,0,12,0,0,40,16,0,0,0,0,0,0,0,0,0,0,0,12,79,10,0,0,0,11
+ICSE,2026,conference,https://dblp.org/db/conf/icse/,393,72,0,0,0,89,0,20,72,72,partial abstract or track evidence,109,15,0,15,0,0,57,37,0,0,0,0,0,0,0,0,0,0,0,15,88,14,0,0,0,15
+ICSE,2027,conference,https://dblp.org/db/conf/icse/,8,0,0,0,0,8,0,0,8,8,early public records with dated evidence,8,8,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,44,8,0,0,0,8
+IEEE VIS,2024,conference,https://dblp.org/db/conf/visualization/,269,81,0,16,0,5,0,1,4,4,partial coverage with additional program track review,6,4,0,4,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,4,10,1,0,0,0,4
+IEEE VIS,2025,conference,https://dblp.org/db/conf/visualization/,291,40,0,22,0,5,1,1,5,5,partial coverage with additional program track review,7,3,0,3,0,0,2,2,0,0,0,0,0,0,0,0,0,0,0,3,10,1,0,0,0,3
+IEEE VIS,2026,conference,https://dblp.org/db/conf/visualization/,212,0,0,0,0,21,0,3,17,17,partial coverage with additional program track review,24,8,0,8,0,0,8,7,0,1,0,0,0,0,0,0,0,0,0,8,63,7,0,0,0,8
+IJCAI,2024,conference,https://dblp.org/db/conf/ijcai/,1048,124,0,0,923,42,24,27,93,60,proceedings or journal index,93,66,0,37,19,10,0,0,0,1,0,18,0,1,0,4,3,0,0,66,317,46,1,1,26,0
+IJCAI,2025,conference,https://dblp.org/db/conf/ijcai/,1279,77,0,0,1202,125,46,38,209,106,proceedings or journal index,209,162,0,118,37,7,0,0,0,0,0,33,0,2,0,8,4,0,0,162,693,134,2,1,10,1
+IJCAI,2026,conference,https://dblp.org/db/conf/ijcai/,974,98,0,0,870,118,57,47,222,90,proceedings or journal index,222,165,0,108,45,12,0,0,0,2,0,42,0,3,0,5,5,0,0,165,729,132,0,0,0,0
+IJCV,2024,journal,https://dblp.org/db/journals/ijcv/,300,9,0,0,0,0,0,10,5,5,journal volume snapshot,10,0,0,0,0,0,5,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+IJCV,2025,journal,https://dblp.org/db/journals/ijcv/,420,19,0,0,0,11,0,18,15,15,journal volume snapshot,29,2,0,2,0,0,13,14,0,0,0,0,0,0,0,0,0,0,0,2,45,2,0,0,0,2
+IJCV,2026,journal,https://dblp.org/db/journals/ijcv/,536,5,0,2,0,31,0,23,32,32,journal volume snapshot,54,3,0,3,0,0,28,22,0,0,0,0,0,0,0,0,0,1,0,3,25,3,0,0,0,3
+IJHCS,2024,journal,https://dblp.org/db/journals/ijmms/,130,1,0,0,0,0,0,3,0,0,journal volume snapshot,3,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+IJHCS,2025,journal,https://dblp.org/db/journals/ijmms/,190,0,0,0,0,14,0,6,3,3,journal volume snapshot,20,2,0,2,0,0,1,17,0,0,0,0,0,0,0,0,0,0,0,2,19,1,0,0,0,2
+IJHCS,2026,journal,https://dblp.org/db/journals/ijmms/,151,1,0,0,0,8,0,7,2,2,journal volume snapshot,15,2,0,2,0,0,0,13,0,0,0,0,0,0,0,0,0,0,0,2,11,1,0,0,0,2
+INFOCOM,2024,conference,https://dblp.org/db/conf/infocom/,449,193,0,0,0,1,0,4,1,1,partial abstract or track evidence,5,0,0,0,0,0,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+INFOCOM,2025,conference,https://dblp.org/db/conf/infocom/,515,243,0,0,0,11,0,4,6,6,partial abstract or track evidence,15,2,0,2,0,0,4,9,0,0,0,0,0,0,0,0,0,0,0,2,27,2,0,0,0,2
+INFOCOM,2026,conference,https://dblp.org/db/conf/infocom/,607,257,0,0,0,31,0,11,18,18,partial abstract or track evidence,42,3,0,3,0,0,15,24,0,0,0,0,0,0,0,0,0,0,0,3,18,2,0,0,0,3
+ISCA,2024,conference,https://dblp.org/db/conf/isca/,87,0,0,0,0,5,0,1,5,5,partial abstract or track evidence,6,3,0,3,0,0,2,1,0,0,0,0,0,0,0,0,0,0,0,3,44,2,0,0,0,3
+ISCA,2025,conference,https://dblp.org/db/conf/isca/,135,0,0,0,0,18,0,0,18,6,partial abstract or track evidence,18,3,0,3,0,0,3,0,12,0,0,0,0,0,0,0,0,0,0,3,47,3,0,0,0,3
+ISCA,2026,conference,https://dblp.org/db/conf/isca/,172,0,0,0,0,26,0,7,13,12,partial abstract or track evidence,33,6,0,6,0,0,7,20,0,0,0,0,0,0,0,0,0,0,0,6,93,6,0,0,0,6
+ISSTA,2024,conference,https://dblp.org/db/conf/issta/,170,27,0,0,0,18,0,5,23,13,partial abstract or track evidence,23,3,0,3,0,0,10,0,10,0,0,0,0,0,0,0,0,0,0,3,17,3,0,0,0,3
+ISSTA,2025,conference,https://dblp.org/db/conf/issta/,145,35,0,0,107,27,9,9,45,21,partial abstract or track evidence,45,5,0,5,0,0,16,0,24,0,0,0,0,0,0,0,0,0,0,5,31,3,0,0,0,5
+ISSTA,2026,conference,https://dblp.org/db/conf/issta/,210,0,0,0,210,64,44,22,130,63,partial abstract or track evidence,130,7,0,7,0,0,56,0,67,0,0,0,0,0,0,0,0,0,0,7,48,7,0,0,0,7
+JACM,2024,journal,https://dblp.org/db/journals/jacm/,42,0,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+JACM,2025,journal,https://dblp.org/db/journals/jacm/,43,0,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+JACM,2026,journal,https://dblp.org/db/journals/jacm/,35,0,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+JMLR,2024,journal,https://dblp.org/db/journals/jmlr/,422,1,0,0,421,2,3,3,8,7,proceedings or journal index,8,4,0,2,2,0,0,0,0,0,0,3,0,0,0,0,1,0,0,4,38,0,0,0,0,0
+JMLR,2025,journal,https://dblp.org/db/journals/jmlr/,309,0,0,1,309,2,1,4,7,4,proceedings or journal index,7,3,0,2,0,1,0,0,0,0,0,2,0,0,0,0,2,0,0,3,53,1,0,0,0,0
+JMLR,2026,journal,https://dblp.org/db/journals/jmlr/,291,0,0,2,291,4,1,1,6,3,proceedings or journal index,6,4,0,4,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,5,106,3,0,0,0,0
+JSAC,2024,journal,https://dblp.org/db/journals/jsac/,252,0,0,0,0,1,0,0,1,1,journal volume snapshot,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10,1,0,0,0,1
+JSAC,2025,journal,https://dblp.org/db/journals/jsac/,291,1,0,0,0,5,0,1,4,4,journal volume snapshot,6,2,0,2,0,0,2,2,0,0,0,0,0,0,0,0,0,0,0,2,21,2,0,0,0,2
+JSAC,2026,journal,https://dblp.org/db/journals/jsac/,446,1,0,0,0,28,0,2,12,12,journal volume snapshot,30,3,0,3,0,0,9,18,0,0,0,0,0,0,0,0,0,0,0,3,26,3,0,0,0,3
+Journal of Cryptology,2024,journal,https://dblp.org/db/journals/joc/,39,0,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Journal of Cryptology,2025,journal,https://dblp.org/db/journals/joc/,36,1,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Journal of Cryptology,2026,journal,https://dblp.org/db/journals/joc/,33,1,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+KDD,2024,conference,https://dblp.org/db/conf/kdd/,648,76,0,0,572,49,13,13,75,60,partial coverage with additional program track review,75,43,0,43,0,0,18,0,12,1,0,0,0,0,0,1,0,0,0,43,299,38,0,1,22,43
+KDD,2025,conference,https://dblp.org/db/conf/kdd/,843,61,0,0,782,97,40,39,176,124,partial coverage with additional program track review,176,74,0,73,1,0,45,0,47,2,0,0,0,0,0,8,0,0,0,74,579,64,0,0,0,74
+KDD,2026,conference,https://dblp.org/db/conf/kdd/,1477,71,0,0,1388,265,158,108,531,346,partial coverage with additional program track review,531,181,0,168,12,1,160,0,174,4,0,0,1,0,0,10,1,0,0,181,1422,162,0,0,0,181
+KDD,2027,conference,https://dblp.org/db/conf/kdd/,8,0,0,0,0,8,0,0,8,8,early public records with dated evidence,8,8,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,52,8,0,0,0,8
+LICS,2024,conference,https://dblp.org/db/conf/lics/,72,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LICS,2025,conference,https://dblp.org/db/conf/lics/,66,1,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LICS,2026,conference,https://dblp.org/db/conf/lics/,84,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+MICRO,2024,conference,https://dblp.org/db/conf/micro/,115,0,0,0,0,4,0,0,3,3,partial abstract or track evidence,4,1,0,1,0,0,2,1,0,0,0,0,0,0,0,0,0,0,0,1,16,1,0,0,0,1
+MICRO,2025,conference,https://dblp.org/db/conf/micro/,123,0,0,0,0,15,0,2,17,8,partial abstract or track evidence,17,2,0,2,0,0,6,0,9,0,0,0,0,0,0,0,0,0,0,2,41,2,0,0,0,2
+MICRO,2026,conference,https://dblp.org/db/conf/micro/,223,0,0,0,0,45,0,6,16,16,partial abstract or track evidence,51,2,0,2,0,0,14,35,0,0,0,0,0,0,0,0,0,0,0,2,42,2,0,0,0,2
+MobiCom,2024,conference,https://dblp.org/db/conf/mobicom/,284,145,0,0,0,2,0,1,3,2,partial abstract or track evidence,3,1,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,1,7,1,0,0,0,1
+MobiCom,2025,conference,https://dblp.org/db/conf/mobicom/,157,81,0,0,0,7,0,4,11,3,partial abstract or track evidence,11,1,0,1,0,0,2,0,8,0,0,0,0,0,0,0,0,0,0,1,14,1,0,0,0,1
+MobiCom,2026,conference,https://dblp.org/db/conf/mobicom/,207,119,0,0,0,7,0,4,11,4,partial abstract or track evidence,11,1,0,1,0,0,3,0,7,0,0,0,0,0,0,0,0,0,0,1,11,1,0,0,0,1
+NDSS,2024,conference,https://dblp.org/db/conf/ndss/,140,0,0,0,0,5,0,1,6,3,partial abstract or track evidence,6,4,0,4,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,4,26,4,0,0,0,1
+NDSS,2025,conference,https://dblp.org/db/conf/ndss/,211,0,0,0,0,13,0,4,15,7,partial abstract or track evidence,17,10,0,10,0,0,5,2,0,0,0,0,0,0,0,0,0,0,0,10,104,10,0,2,39,2
+NDSS,2026,conference,https://dblp.org/db/conf/ndss/,265,0,0,0,0,37,0,9,42,28,partial abstract or track evidence,46,17,0,17,0,0,25,4,0,0,0,0,0,0,0,0,0,0,0,17,159,15,0,0,0,2
+NSDI,2024,conference,https://dblp.org/db/conf/nsdi/,112,0,0,0,112,2,0,0,2,2,partial abstract or track evidence,2,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,12,1,0,1,17,1
+NSDI,2025,conference,https://dblp.org/db/conf/nsdi/,83,0,0,0,83,4,1,1,4,0,partial abstract or track evidence,6,4,0,4,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,4,64,4,0,2,72,0
+NSDI,2026,conference,https://dblp.org/db/conf/nsdi/,150,0,0,0,150,20,5,7,23,8,partial abstract or track evidence,32,16,0,16,0,0,6,9,0,1,0,0,0,0,0,0,0,0,0,16,263,15,0,3,68,1
+NeurIPS,2024,conference,https://dblp.org/db/conf/nips/,4493,1,0,0,4492,627,276,248,1151,903,proceedings or journal index,1151,210,1,205,5,0,930,0,0,1,0,1,0,0,0,7,1,0,0,210,2297,130,70,35,552,1
+NeurIPS,2025,conference,https://dblp.org/db/conf/nips/,5823,0,0,0,5823,1152,617,383,2152,1684,proceedings or journal index,2152,274,0,257,17,0,1865,0,0,0,0,1,0,2,0,9,1,0,0,274,2631,193,89,29,488,3
+NeurIPS,2026,conference,https://dblp.org/db/conf/nips/,9001,0,0,0,9001,1633,1184,880,3697,2688,conference program,3697,163,0,163,0,0,2507,0,1007,1,0,0,0,1,0,15,3,0,0,163,1454,113,13,4,33,163
+OOPSLA,2024,conference,https://dblp.org/db/conf/oopsla/,148,0,0,0,0,6,0,1,7,5,partial abstract or track evidence,7,1,0,1,0,0,4,0,2,0,0,0,0,0,0,0,0,0,0,1,3,1,0,0,0,1
+OOPSLA,2025,conference,https://dblp.org/db/conf/oopsla/,216,1,0,0,0,6,0,2,8,5,partial abstract or track evidence,8,1,0,1,0,0,4,0,3,0,0,0,0,0,0,0,0,0,0,1,12,1,0,0,0,1
+OOPSLA,2026,conference,https://dblp.org/db/conf/oopsla/,172,1,0,0,0,12,0,1,13,7,partial abstract or track evidence,13,2,0,2,0,0,5,0,6,0,0,0,0,0,0,0,0,0,0,2,40,2,0,0,0,2
+OSDI,2024,conference,https://dblp.org/db/conf/osdi/,53,0,0,0,53,8,0,2,8,6,partial abstract or track evidence,10,4,0,4,0,0,4,2,0,0,0,0,0,0,0,0,0,0,0,4,66,4,0,2,84,2
+OSDI,2025,conference,https://dblp.org/db/conf/osdi/,53,0,0,0,53,4,4,2,7,5,partial abstract or track evidence,10,3,0,3,0,0,4,3,0,0,0,0,0,0,0,0,0,0,0,3,39,3,0,1,18,1
+OSDI,2026,conference,https://dblp.org/db/conf/osdi/,136,0,0,0,136,21,8,8,27,12,partial abstract or track evidence,37,17,0,17,0,0,9,10,0,1,0,0,0,0,0,0,0,0,0,17,269,16,0,2,48,2
+PLDI,2024,conference,https://dblp.org/db/conf/pldi/,89,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PLDI,2025,conference,https://dblp.org/db/conf/pldi/,88,0,0,0,0,2,0,1,3,2,partial abstract or track evidence,3,1,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,1,16,0,0,0,0,1
+PLDI,2026,conference,https://dblp.org/db/conf/pldi/,108,2,0,0,0,2,0,0,2,2,partial abstract or track evidence,2,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,28,2,0,0,0,2
+POPL,2024,conference,https://dblp.org/db/conf/popl/,93,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POPL,2025,conference,https://dblp.org/db/conf/popl/,79,0,0,0,0,1,0,0,1,1,partial abstract or track evidence,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,1,0,0,0,1
+POPL,2026,conference,https://dblp.org/db/conf/popl/,92,1,0,0,0,0,0,1,1,1,partial abstract or track evidence,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PPoPP,2024,conference,https://dblp.org/db/conf/ppopp/,51,19,0,0,0,0,0,1,1,0,partial abstract or track evidence,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PPoPP,2025,conference,https://dblp.org/db/conf/ppopp/,50,12,0,0,0,2,0,2,4,2,partial abstract or track evidence,4,2,0,2,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,2,28,0,0,0,0,2
+PPoPP,2026,conference,https://dblp.org/db/conf/ppopp/,51,0,0,0,0,4,0,1,5,0,partial abstract or track evidence,5,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Proc. IEEE,2024,journal,https://dblp.org/db/journals/pieee/,63,2,0,0,0,1,0,0,1,1,journal volume snapshot,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Proc. IEEE,2025,journal,https://dblp.org/db/journals/pieee/,46,1,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Proc. IEEE,2026,journal,https://dblp.org/db/journals/pieee/,37,0,0,0,0,1,0,0,1,1,journal volume snapshot,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,15,1,0,0,0,1
+RTSS,2024,conference,https://dblp.org/db/conf/rtss/,42,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+RTSS,2025,conference,https://dblp.org/db/conf/rtss/,58,0,0,0,0,3,0,1,3,3,partial abstract or track evidence,4,2,0,2,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,24,0,0,0,0,2
+RTSS,2026,conference,https://dblp.org/db/conf/rtss/,64,0,0,0,0,4,0,3,1,1,partial abstract or track evidence,7,1,0,1,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,1,5,1,0,0,0,1
+S&P,2024,conference,https://dblp.org/db/conf/sp/,297,37,0,0,0,8,0,3,4,4,partial abstract or track evidence,11,1,0,1,0,0,3,7,0,0,0,0,0,0,0,0,0,0,0,1,6,1,0,0,0,1
+S&P,2025,conference,https://dblp.org/db/conf/sp/,306,51,0,0,0,15,0,7,10,10,partial abstract or track evidence,22,2,0,2,0,0,8,12,0,0,0,0,0,0,0,0,0,0,0,2,24,2,0,0,0,2
+S&P,2026,conference,https://dblp.org/db/conf/sp/,298,45,0,0,0,34,0,3,22,22,partial abstract or track evidence,37,2,0,2,0,0,20,15,0,0,0,0,0,0,0,0,0,0,0,2,22,2,0,0,0,2
+SC,2024,conference,https://dblp.org/db/conf/sc/,334,226,0,0,0,6,0,2,5,5,partial abstract or track evidence,8,2,0,2,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,2,25,1,0,0,0,2
+SC,2025,conference,https://dblp.org/db/conf/sc/,432,288,0,0,0,12,0,4,16,9,partial abstract or track evidence,16,2,0,2,0,0,7,0,7,0,0,0,0,0,0,0,0,0,0,2,27,2,0,0,0,2
+SC,2026,conference,https://dblp.org/db/conf/sc/,158,9,0,0,0,21,0,7,7,7,partial abstract or track evidence,28,1,0,1,0,0,6,21,0,0,0,0,0,0,0,0,0,0,0,1,19,1,0,0,0,1
+SCIS,2024,journal,https://dblp.org/db/journals/chinaf/,364,4,0,0,0,9,0,6,8,8,journal volume snapshot,15,2,0,2,0,0,6,7,0,0,0,0,0,0,0,0,0,0,0,2,9,1,0,0,0,2
+SCIS,2025,journal,https://dblp.org/db/journals/chinaf/,382,2,0,0,0,18,0,2,6,6,journal volume snapshot,20,2,0,2,0,0,4,14,0,0,0,0,0,0,0,0,0,0,0,2,21,2,0,0,0,2
+SCIS,2026,journal,https://dblp.org/db/journals/chinaf/,198,0,0,0,0,7,0,0,3,3,journal volume snapshot,7,3,0,3,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,3,13,1,0,0,0,3
+SICOMP,2024,journal,https://dblp.org/db/journals/siamcomp/,57,0,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SICOMP,2025,journal,https://dblp.org/db/journals/siamcomp/,59,1,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SICOMP,2026,journal,https://dblp.org/db/journals/siamcomp/,68,0,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SIGCOMM,2024,conference,https://dblp.org/db/conf/sigcomm/,107,45,0,0,0,3,0,0,3,0,partial abstract or track evidence,3,2,0,2,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,2,36,2,0,0,0,2
+SIGCOMM,2025,conference,https://dblp.org/db/conf/sigcomm/,154,80,0,0,0,7,0,2,9,2,partial abstract or track evidence,9,1,0,1,0,0,1,0,7,0,0,0,0,0,0,0,0,0,0,1,22,1,0,0,0,1
+SIGCOMM,2026,conference,https://dblp.org/db/conf/sigcomm/,200,83,0,0,0,13,0,1,14,3,partial abstract or track evidence,14,1,0,1,0,0,2,0,11,0,0,0,0,0,0,0,0,0,0,1,16,1,0,0,0,1
+SIGGRAPH,2024,conference,https://dblp.org/db/conf/siggraph/,328,194,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SIGGRAPH,2025,conference,https://dblp.org/db/conf/siggraph/,314,140,0,0,0,2,0,1,3,3,partial abstract or track evidence,3,1,0,1,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,1,9,1,0,0,0,1
+SIGGRAPH,2026,conference,https://dblp.org/db/conf/siggraph/,286,92,0,0,0,4,0,3,7,6,partial abstract or track evidence,7,1,0,1,0,0,5,0,1,0,0,0,0,0,0,0,0,0,0,1,9,1,0,0,0,1
+SIGIR,2024,conference,https://dblp.org/db/conf/sigir/,389,91,0,0,298,58,16,18,92,67,partial coverage with additional program track review,92,47,0,45,2,0,21,0,22,0,0,0,0,1,0,0,1,0,0,47,197,31,0,0,0,47
+SIGIR,2025,conference,https://dblp.org/db/conf/sigir/,540,115,0,0,163,99,24,25,148,97,partial coverage with additional program track review,148,74,0,68,6,0,25,0,44,2,0,1,0,1,0,0,1,0,0,74,318,50,0,1,11,74
+SIGIR,2026,conference,https://dblp.org/db/conf/sigir/,686,189,0,0,495,131,89,46,266,162,partial coverage with additional program track review,266,89,0,80,5,4,81,0,92,3,0,0,0,1,0,0,0,0,0,89,403,60,0,0,0,89
+SIGMOD,2024,conference,https://dblp.org/db/conf/sigmod/,200,0,0,0,134,3,1,4,8,4,title or DOI matched to conference program,8,2,0,2,0,0,2,0,4,0,0,0,0,0,0,0,0,0,0,2,18,2,0,0,0,2
+SIGMOD,2025,conference,https://dblp.org/db/conf/sigmod/,228,0,0,0,228,18,4,5,27,17,title or DOI matched to conference program,27,4,0,4,0,0,13,0,10,0,0,0,0,0,0,0,0,0,0,4,50,4,0,0,0,4
+SIGMOD,2026,conference,https://dblp.org/db/conf/sigmod/,343,0,0,0,343,41,24,9,74,41,title or DOI matched to conference program,74,7,0,7,0,0,34,0,33,0,0,0,0,0,0,0,0,0,0,7,100,6,0,0,0,7
+SIGMOD,2027,conference,https://dblp.org/db/conf/sigmod/,115,0,0,0,115,18,11,4,33,19,early public records with dated evidence,33,17,0,12,3,2,0,0,12,1,0,0,0,0,0,0,3,0,0,17,156,16,0,0,0,16
+SODA,2024,conference,https://dblp.org/db/conf/soda/,192,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SODA,2025,conference,https://dblp.org/db/conf/soda/,192,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SODA,2026,conference,https://dblp.org/db/conf/soda/,243,1,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SOSP,2024,conference,https://dblp.org/db/conf/sosp/,43,0,0,0,0,4,0,0,4,2,partial abstract or track evidence,4,1,0,1,0,0,1,0,2,0,0,0,0,0,0,0,0,0,0,1,14,1,0,0,0,1
+SOSP,2025,conference,https://dblp.org/db/conf/sosp/,66,0,0,0,0,14,0,3,17,10,partial abstract or track evidence,17,3,0,3,0,0,7,0,7,0,0,0,0,0,0,0,0,0,0,3,36,3,0,0,0,3
+SOSP,2026,conference,https://dblp.org/db/conf/sosp/,62,0,0,0,0,9,0,1,10,6,partial abstract or track evidence,10,3,0,3,0,0,3,0,4,0,0,0,0,0,0,0,0,0,0,3,36,3,0,0,0,3
+STOC,2024,conference,https://dblp.org/db/conf/stoc/,190,2,0,0,0,0,0,1,1,1,partial abstract or track evidence,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1
+STOC,2025,conference,https://dblp.org/db/conf/stoc/,219,0,0,0,0,0,0,1,1,1,partial abstract or track evidence,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+STOC,2026,conference,https://dblp.org/db/conf/stoc/,211,0,0,0,0,0,0,0,0,0,partial abstract or track evidence,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TACO,2024,journal,https://dblp.org/db/journals/taco/,91,0,0,0,0,0,0,2,2,0,journal volume snapshot,2,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TACO,2025,journal,https://dblp.org/db/journals/taco/,120,1,0,0,0,1,0,0,1,1,journal volume snapshot,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,19,1,0,0,0,1
+TACO,2026,journal,https://dblp.org/db/journals/taco/,80,1,0,0,0,9,0,2,11,3,journal volume snapshot,11,2,0,2,0,0,1,0,8,0,0,0,0,0,0,0,0,0,0,2,24,2,0,0,0,2
+TC,2024,journal,https://dblp.org/db/journals/tc/,199,1,0,0,0,0,0,2,0,0,journal volume snapshot,2,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TC,2025,journal,https://dblp.org/db/journals/tc/,304,0,0,0,0,4,0,2,3,3,journal volume snapshot,6,1,0,1,0,0,2,3,0,0,0,0,0,0,0,0,0,0,0,1,12,1,0,0,0,1
+TC,2026,journal,https://dblp.org/db/journals/tc/,338,1,0,0,0,18,0,3,5,5,journal volume snapshot,21,1,0,1,0,0,4,16,0,0,0,0,0,0,0,0,0,0,0,1,12,1,0,0,0,1
+TCAD,2024,journal,https://dblp.org/db/journals/tcad/,388,0,0,0,0,2,0,2,2,2,journal volume snapshot,4,1,0,1,0,0,1,2,0,0,0,0,0,0,0,0,0,0,0,1,5,1,0,0,0,1
+TCAD,2025,journal,https://dblp.org/db/journals/tcad/,385,1,0,0,0,4,0,3,2,2,journal volume snapshot,7,1,0,1,0,0,1,5,0,0,0,0,0,0,0,0,0,0,0,1,9,1,0,0,0,1
+TCAD,2026,journal,https://dblp.org/db/journals/tcad/,515,1,0,0,0,20,0,4,10,10,journal volume snapshot,24,2,0,2,0,0,8,14,0,0,0,0,0,0,0,0,0,0,0,2,21,2,0,0,0,2
+TDSC,2024,journal,https://dblp.org/db/journals/tdsc/,389,1,0,0,0,1,0,0,0,0,journal volume snapshot,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TDSC,2025,journal,https://dblp.org/db/journals/tdsc/,524,0,0,0,0,7,0,7,5,5,journal volume snapshot,14,1,0,1,0,0,4,9,0,0,0,0,0,0,0,0,0,0,0,1,10,1,0,0,0,1
+TDSC,2026,journal,https://dblp.org/db/journals/tdsc/,630,1,0,0,0,16,0,10,12,12,journal volume snapshot,26,4,0,4,0,0,8,14,0,0,0,0,0,0,0,0,0,0,0,4,26,4,0,0,0,4
+TIFS,2024,journal,https://dblp.org/db/journals/tifs/,728,1,0,0,0,4,0,4,2,2,journal volume snapshot,8,1,0,1,0,0,1,6,0,0,0,0,0,0,0,0,0,0,0,1,8,1,0,0,0,1
+TIFS,2025,journal,https://dblp.org/db/journals/tifs/,918,1,0,0,915,18,9,22,17,17,journal volume snapshot,49,2,0,2,0,0,15,32,0,0,0,0,0,0,0,0,0,0,0,2,16,2,0,0,0,2
+TIFS,2026,journal,https://dblp.org/db/journals/tifs/,726,1,0,0,392,51,7,21,33,33,journal volume snapshot,79,5,0,5,0,0,28,46,0,0,0,0,0,0,0,0,0,0,0,5,36,5,0,0,0,5
+TIP,2024,journal,https://dblp.org/db/journals/tip/,496,0,0,0,496,2,1,5,4,4,journal volume snapshot,8,0,0,0,0,0,3,4,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TIP,2025,journal,https://dblp.org/db/journals/tip/,619,1,0,0,616,7,12,11,11,11,journal volume snapshot,30,2,0,1,1,0,9,19,0,0,0,0,0,0,0,0,0,0,0,2,22,2,0,0,0,2
+TIP,2026,journal,https://dblp.org/db/journals/tip/,855,0,0,0,396,26,15,30,26,26,journal volume snapshot,71,2,0,1,1,0,24,45,0,0,0,0,0,0,0,0,0,0,0,2,12,2,0,0,0,2
+TIT,2024,journal,https://dblp.org/db/journals/tit/,507,8,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TIT,2025,journal,https://dblp.org/db/journals/tit/,523,4,0,0,0,1,0,0,1,1,journal volume snapshot,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+TIT,2026,journal,https://dblp.org/db/journals/tit/,518,2,0,0,0,0,0,1,1,1,journal volume snapshot,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TKDE,2024,journal,https://dblp.org/db/journals/tkde/,666,0,0,0,1,7,0,8,11,11,journal volume snapshot,15,2,0,2,0,0,9,4,0,0,0,0,0,0,0,0,0,0,0,2,33,2,0,0,0,2
+TKDE,2025,journal,https://dblp.org/db/journals/tkde/,512,0,0,0,466,21,6,11,21,21,journal volume snapshot,38,6,0,6,0,0,15,17,0,0,0,0,0,0,0,0,0,0,0,6,47,5,0,0,0,6
+TKDE,2026,journal,https://dblp.org/db/journals/tkde/,579,0,0,2,326,46,9,9,24,24,journal volume snapshot,64,5,0,5,0,0,19,36,0,0,0,0,0,0,0,4,0,0,0,5,34,5,0,0,0,5
+TMC,2024,journal,https://dblp.org/db/journals/tmc/,984,0,0,0,0,1,0,11,3,3,journal volume snapshot,12,0,0,0,0,0,3,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TMC,2025,journal,https://dblp.org/db/journals/tmc/,885,3,0,0,0,11,0,15,7,7,journal volume snapshot,26,2,0,2,0,0,5,19,0,0,0,0,0,0,0,0,0,0,0,2,26,2,0,0,0,2
+TMC,2026,journal,https://dblp.org/db/journals/tmc/,965,2,0,1,0,37,0,24,18,18,journal volume snapshot,61,7,0,7,0,0,11,43,0,0,0,0,0,0,0,0,0,0,0,7,61,6,0,0,0,7
+TMM,2024,journal,https://dblp.org/db/journals/tmm/,873,0,0,0,873,4,2,9,5,5,journal volume snapshot,15,1,0,1,0,0,4,10,0,0,0,0,0,0,0,0,0,0,0,1,8,1,0,0,0,1
+TMM,2025,journal,https://dblp.org/db/journals/tmm/,755,0,0,0,754,21,16,27,27,27,journal volume snapshot,64,4,0,4,0,0,23,37,0,0,0,0,0,0,0,0,0,0,0,4,24,4,0,0,0,4
+TMM,2026,journal,https://dblp.org/db/journals/tmm/,1452,0,0,0,276,52,8,50,36,36,journal volume snapshot,110,6,0,6,0,0,30,74,0,0,0,0,0,0,0,0,0,0,0,6,56,6,0,0,0,6
+TOCHI,2024,journal,https://dblp.org/db/journals/tochi/,83,0,0,0,0,0,0,1,1,0,journal volume snapshot,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TOCHI,2025,journal,https://dblp.org/db/journals/tochi/,68,0,0,0,0,5,0,0,5,3,journal volume snapshot,5,1,0,1,0,0,2,0,2,0,0,0,0,0,0,0,0,0,0,1,13,1,0,0,0,1
+TOCHI,2026,journal,https://dblp.org/db/journals/tochi/,54,0,0,0,0,8,0,1,9,2,journal volume snapshot,9,1,0,1,0,0,1,0,7,0,0,0,0,0,0,0,0,0,0,1,7,0,0,0,0,1
+TOCS,2024,journal,https://dblp.org/db/journals/tocs/,9,1,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TOCS,2025,journal,https://dblp.org/db/journals/tocs/,13,0,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TOCS,2026,journal,https://dblp.org/db/journals/tocs/,36,0,0,0,0,1,0,0,1,1,journal volume snapshot,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,19,1,0,0,0,1
+TODS,2024,journal,https://dblp.org/db/journals/tods/,16,0,0,0,16,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TODS,2025,journal,https://dblp.org/db/journals/tods/,17,1,0,0,16,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TODS,2026,journal,https://dblp.org/db/journals/tods/,24,0,0,0,24,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TOG,2024,journal,https://dblp.org/db/journals/tog/,283,0,0,0,0,4,0,1,5,3,journal volume snapshot,5,2,0,2,0,0,1,0,2,0,0,0,0,0,0,0,0,0,0,2,32,2,0,0,0,2
+TOG,2025,journal,https://dblp.org/db/journals/tog/,274,0,0,0,0,2,0,1,3,3,journal volume snapshot,3,1,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,10,1,0,0,0,1
+TOG,2026,journal,https://dblp.org/db/journals/tog/,189,13,0,0,0,3,0,2,5,3,journal volume snapshot,5,1,0,1,0,0,1,0,2,0,0,1,0,0,0,0,0,0,0,1,13,0,0,0,0,1
+TOIS,2024,journal,https://dblp.org/db/journals/tois/,167,0,0,0,0,0,0,4,4,4,journal volume snapshot,4,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TOIS,2025,journal,https://dblp.org/db/journals/tois/,168,0,0,0,0,33,0,3,36,22,journal volume snapshot,36,6,0,6,0,0,16,0,14,0,0,0,0,0,0,0,0,0,0,6,35,5,0,0,0,6
+TOIS,2026,journal,https://dblp.org/db/journals/tois/,175,7,0,0,0,43,0,2,45,23,journal volume snapshot,45,6,0,6,0,0,17,0,22,0,0,0,0,0,0,0,0,0,0,6,55,4,0,0,0,6
+TON,2024,journal,https://dblp.org/db/journals/ton/,364,0,0,0,0,0,0,2,0,0,journal volume snapshot,2,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TON,2025,journal,https://dblp.org/db/journals/ton/,234,0,0,0,0,0,0,1,0,0,journal volume snapshot,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TON,2026,journal,https://dblp.org/db/journals/ton/,560,0,0,0,0,21,0,5,9,9,journal volume snapshot,26,2,0,2,0,0,7,17,0,0,0,0,0,0,0,0,0,0,0,2,12,2,0,0,0,2
+TOPLAS,2024,journal,https://dblp.org/db/journals/toplas/,15,0,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TOPLAS,2025,journal,https://dblp.org/db/journals/toplas/,20,2,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TOPLAS,2026,journal,https://dblp.org/db/journals/toplas/,15,0,0,0,0,1,0,0,1,1,journal volume snapshot,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,20,0,0,0,0,1
+TOS,2024,journal,https://dblp.org/db/journals/tos/,27,0,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TOS,2025,journal,https://dblp.org/db/journals/tos/,41,0,0,0,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TOS,2026,journal,https://dblp.org/db/journals/tos/,48,0,0,1,0,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TOSEM,2024,journal,https://dblp.org/db/journals/tosem/,223,7,0,0,0,8,0,11,19,11,journal volume snapshot,19,4,0,4,0,0,7,0,8,0,0,0,0,0,0,0,0,0,0,4,40,3,0,0,0,4
+TOSEM,2025,journal,https://dblp.org/db/journals/tosem/,242,8,0,0,0,30,0,11,41,33,journal volume snapshot,41,5,0,5,0,0,28,0,8,0,0,0,0,0,0,0,0,0,0,5,26,4,0,0,0,5
+TOSEM,2026,journal,https://dblp.org/db/journals/tosem/,344,9,0,1,0,72,0,20,92,51,journal volume snapshot,92,5,0,5,0,0,46,0,41,0,0,0,0,0,0,0,0,0,0,5,20,3,0,0,0,5
+TPAMI,2024,journal,https://dblp.org/db/journals/pami/,732,1,0,1,730,3,3,15,17,14,journal volume snapshot,21,5,0,0,2,3,9,4,0,0,0,3,0,0,0,0,0,0,0,5,68,3,0,0,0,5
+TPAMI,2025,journal,https://dblp.org/db/journals/pami/,778,2,0,5,774,19,13,29,44,42,journal volume snapshot,61,23,0,15,5,3,20,17,0,0,0,1,0,0,0,0,0,0,0,23,244,19,0,0,0,23
+TPAMI,2026,journal,https://dblp.org/db/journals/pami/,1122,3,0,18,539,40,9,50,68,63,journal volume snapshot,99,39,0,28,3,8,27,31,0,0,0,0,0,0,0,0,1,1,0,39,386,34,0,0,0,37
+TPDS,2024,journal,https://dblp.org/db/journals/tpds/,175,0,0,0,0,0,0,1,1,1,journal volume snapshot,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TPDS,2025,journal,https://dblp.org/db/journals/tpds/,193,0,0,0,0,3,0,2,1,0,journal volume snapshot,5,1,0,1,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,1,15,1,0,0,0,0
+TPDS,2026,journal,https://dblp.org/db/journals/tpds/,192,0,0,1,0,14,0,3,4,4,journal volume snapshot,17,3,0,3,0,0,1,13,0,0,0,0,0,0,0,0,0,0,0,3,43,3,0,0,0,3
+TSC,2024,journal,https://dblp.org/db/journals/tsc/,323,0,0,0,0,2,0,2,2,2,journal volume snapshot,4,1,0,1,0,0,1,2,0,0,0,0,0,0,0,0,0,0,0,1,10,1,0,0,0,1
+TSC,2025,journal,https://dblp.org/db/journals/tsc/,312,0,0,0,0,6,0,2,4,4,journal volume snapshot,8,2,0,2,0,0,2,4,0,0,0,0,0,0,0,0,0,0,0,2,17,2,0,0,0,2
+TSC,2026,journal,https://dblp.org/db/journals/tsc/,265,3,0,0,0,28,0,6,7,7,journal volume snapshot,34,3,0,3,0,0,4,27,0,0,0,0,0,0,0,0,0,0,0,3,28,3,0,0,0,3
+TSE,2024,journal,https://dblp.org/db/journals/tse/,182,1,0,0,0,15,0,8,22,22,journal volume snapshot,23,4,0,4,0,0,18,1,0,0,0,0,0,0,0,0,0,0,0,4,41,4,0,0,0,4
+TSE,2025,journal,https://dblp.org/db/journals/tse/,228,0,0,0,0,34,0,6,20,20,journal volume snapshot,40,5,0,5,0,0,15,20,0,0,0,0,0,0,0,0,0,0,0,5,39,4,0,0,0,5
+TSE,2026,journal,https://dblp.org/db/journals/tse/,197,1,0,0,0,46,0,11,36,34,journal volume snapshot,57,7,0,7,0,0,29,21,0,0,0,0,0,0,0,0,0,0,0,7,48,3,0,0,0,7
+TVCG,2024,journal,https://dblp.org/db/journals/tvcg/,607,1,0,0,0,0,0,8,6,6,journal volume snapshot,8,0,0,0,0,0,6,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TVCG,2025,journal,https://dblp.org/db/journals/tvcg/,845,4,0,0,838,35,6,13,39,39,journal volume snapshot,54,5,0,5,0,0,33,15,0,0,0,0,0,0,0,1,0,0,0,5,46,4,0,0,0,5
+TVCG,2026,journal,https://dblp.org/db/journals/tvcg/,671,4,0,0,598,28,13,27,44,44,journal volume snapshot,68,10,0,10,0,0,34,24,0,0,0,0,0,0,0,0,0,0,0,10,78,8,0,0,0,10
+UIST,2024,conference,https://dblp.org/db/conf/uist/,260,115,0,0,0,12,0,6,18,12,partial abstract or track evidence,18,4,0,4,0,0,8,0,6,0,0,0,0,0,0,0,0,0,0,4,49,3,0,0,0,4
+UIST,2025,conference,https://dblp.org/db/conf/uist/,390,180,0,0,0,25,0,3,28,16,partial abstract or track evidence,28,5,0,5,0,0,11,0,12,0,0,0,0,0,0,0,0,0,0,5,49,5,0,0,0,5
+UIST,2026,conference,https://dblp.org/db/conf/uist/,251,3,0,0,0,25,0,8,33,17,partial abstract or track evidence,33,5,0,5,0,0,12,0,16,0,0,0,0,0,0,0,0,0,0,5,45,5,0,0,0,5
+USENIX ATC,2024,conference,https://dblp.org/db/conf/usenix/,77,0,0,0,77,5,0,2,5,0,partial abstract or track evidence,7,5,0,5,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,5,79,5,0,2,60,0
+USENIX ATC,2025,conference,https://dblp.org/db/conf/usenix/,100,0,0,0,100,12,2,2,13,4,partial abstract or track evidence,16,10,0,10,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,10,158,9,0,0,0,1
+USENIX Security,2024,conference,https://dblp.org/db/conf/uss/,430,12,0,0,414,16,4,5,20,14,partial abstract or track evidence,25,8,0,8,0,0,12,5,0,0,0,0,0,0,0,0,0,0,0,8,81,7,0,0,0,2
+USENIX Security,2025,conference,https://dblp.org/db/conf/uss/,439,0,0,0,438,54,6,19,66,45,partial abstract or track evidence,79,26,0,26,0,0,39,13,0,1,0,0,0,0,0,0,0,0,0,26,250,21,0,0,0,4
+USENIX Security,2026,conference,https://dblp.org/db/conf/uss/,362,0,0,0,362,52,13,20,66,46,partial abstract or track evidence,85,24,0,24,0,0,41,19,0,0,0,1,0,0,0,0,0,0,0,24,187,19,0,0,0,5
+UbiComp,2024,conference,https://dblp.org/db/conf/huc/,166,0,0,0,0,8,0,5,13,5,title or DOI matched to conference program,13,1,0,1,0,0,4,0,8,0,0,0,0,0,0,0,0,0,0,1,12,1,0,0,0,1
+UbiComp,2025,conference,https://dblp.org/db/conf/huc/,180,0,0,0,0,13,0,3,16,6,title or DOI matched to conference program,16,2,0,2,0,0,4,0,10,0,0,0,0,0,0,0,0,0,0,2,35,2,0,0,0,2
+UbiComp,2026,conference,https://dblp.org/db/conf/huc/,233,0,0,0,0,16,0,8,24,7,title or DOI matched to conference program,24,1,0,1,0,0,6,0,17,0,0,0,0,0,0,0,0,0,0,1,16,1,0,0,0,1
+VLDB,2024,conference,https://dblp.org/db/conf/vldb/,473,154,0,0,319,12,7,5,24,13,PVLDB volume and issue,24,17,0,12,4,1,0,0,0,0,0,3,0,0,0,0,4,0,0,17,134,12,0,0,0,0
+VLDB,2025,conference,https://dblp.org/db/conf/vldb/,609,196,0,0,413,26,20,7,53,29,PVLDB volume and issue,53,39,0,23,13,3,0,0,0,1,0,3,0,0,0,2,8,0,0,39,295,36,0,0,0,1
+VLDB,2026,conference,https://dblp.org/db/conf/vldb/,608,260,0,0,348,37,28,12,77,44,PVLDB volume and issue,77,54,0,37,12,5,0,0,0,3,0,11,0,0,0,0,9,0,0,54,482,46,0,0,0,0
+VLDB,2027,conference,https://dblp.org/db/conf/vldb/,70,1,0,0,69,9,5,2,16,7,early public records with dated evidence,16,11,0,9,2,0,0,0,0,0,0,2,0,0,0,0,3,0,0,11,109,10,0,0,0,0
+VLDBJ,2024,journal,https://dblp.org/db/journals/vldb/,81,3,0,0,10,0,0,0,0,0,journal volume snapshot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+VLDBJ,2025,journal,https://dblp.org/db/journals/vldb/,72,2,0,0,26,2,0,2,2,2,journal volume snapshot,4,1,0,1,0,0,1,2,0,0,0,0,0,0,0,0,0,0,0,1,5,1,0,0,0,1
+VLDBJ,2026,journal,https://dblp.org/db/journals/vldb/,64,2,0,0,20,5,0,0,2,2,journal volume snapshot,5,2,0,2,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,2,32,2,0,0,0,2
+VR,2024,conference,https://dblp.org/db/conf/vr/,512,407,0,0,0,2,0,1,0,0,partial abstract or track evidence,3,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+VR,2025,conference,https://dblp.org/db/conf/vr/,563,488,0,0,0,5,0,0,2,2,partial abstract or track evidence,5,2,0,2,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,2,13,2,0,0,0,2
+VR,2026,conference,https://dblp.org/db/conf/vr/,473,405,0,0,0,1,0,0,1,1,partial abstract or track evidence,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,8,1,0,0,0,1
+WWW,2024,conference,https://dblp.org/db/conf/www/,432,4,0,0,428,37,9,12,58,43,partial coverage with additional program track review,58,32,0,32,0,0,11,0,13,0,0,0,0,1,0,0,1,0,0,32,193,28,0,0,0,32
+WWW,2025,conference,https://dblp.org/db/conf/www/,447,5,0,0,442,80,14,31,125,79,partial coverage with additional program track review,125,57,0,56,1,0,24,0,39,2,0,0,1,0,0,1,1,0,0,57,437,50,1,0,0,57
+WWW,2026,conference,https://dblp.org/db/conf/www/,955,4,0,1,711,236,90,63,389,231,partial coverage with additional program track review,389,148,0,142,5,1,84,0,142,5,0,1,0,0,0,7,2,0,0,148,896,127,0,0,0,148

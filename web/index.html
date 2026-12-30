@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<script defer fetchpriority="high" src="@@APP@@"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+@@WIDE@@
+<title>LLMImage · 大语言模型论文图库</title>
+<meta name="description" content="浏览 @@COUNT@@ 张大语言模型论文插图，按任务、会刊或年份查找方法主图、表征可视化、海报和报告。">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="@@FAVICON@@">
+<style>@@STYLE@@</style>
+<script id="config" type="application/json">@@CONFIG@@</script>
+<script id="shots" type="application/json">@@WEBP@@</script>
+</head>
+<body>
+<a href="#main" class="skip">跳到结果</a>
+<header>
+  <div class="frame mast">
+    <a href="#picks" class="brand" aria-label="LLMImage 首页">@@LOGO@@<span>LLMImage</span></a>
+    <nav aria-label="浏览视图">
+      <a href="#picks">精选</a>
+      <a href="#methods">方法主图</a>
+      <a href="#gallery">图库</a>
+      <a href="#posters">Poster</a>
+      <a href="#slides">PPT</a>
+      <a href="#frequency">频次</a>
+    </nav>
+    <label class="search">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg>
+      <input id="find" type="search" maxlength="160" autocomplete="off" placeholder="搜模型、论文、图注…" aria-label="搜索模型、论文、作者、图号和图注">
+      <kbd>/</kbd>
+    </label>
+  </div>
+  <div class="frame toolbar" id="bar">
+    <div id="quick"></div>
+    <button id="filters" data-op="filters" aria-controls="sheet" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h5m4 0h9M3 17h10m4 0h4"/><circle cx="10" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></svg><span>筛选</span></button>
+    <button id="clear" data-op="reset" hidden>清空</button>
+    <span id="result" role="status"></span>
+    <div id="sheet" hidden></div>
+  </div>
+</header>
+<main id="main" class="frame" tabindex="-1"><noscript>请启用 JavaScript 浏览图库。</noscript></main>
+<div id="tray" hidden></div>
+<button id="top" data-op="top" aria-label="回到顶部" title="回到顶部" hidden>↑</button>
+<dialog id="viewer" aria-labelledby="heading"></dialog>
+<div id="notice" role="status" hidden></div>
+</body>
+</html>

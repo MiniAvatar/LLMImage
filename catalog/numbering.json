@@ -1,0 +1,556 @@
+{
+  "batch": 17,
+  "papers_with_gaps": 38,
+  "numbers": 82,
+  "restored": 73,
+  "unassigned": 9,
+  "items": {
+    "L0de53d5308": {
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a6a90bcc2aa470c3871b2d39a67d26e8-Abstract-Conference.html",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a6a90bcc2aa470c3871b2d39a67d26e8-Paper-Conference.pdf",
+      "sha256": "69cd4ca86d61b923c3b23767b2dd01855096a054fdfb2854868f0570ff4692e2",
+      "gaps": [
+        14,
+        17
+      ],
+      "restored_pages": {
+        "14": 41,
+        "17": 42
+      },
+      "unassigned": []
+    },
+    "L1cdff24270": {
+      "source": "https://ieeexplore.ieee.org/document/11812076",
+      "pdf": "https://arxiv.org/pdf/2507.08523",
+      "sha256": "c1aeea9ca9c5b0895db1fc06d20b875ae6d7d19015e9f00275d2ce57629bdeb0",
+      "gaps": [
+        4
+      ],
+      "restored_pages": {
+        "4": 4
+      },
+      "unassigned": []
+    },
+    "L2352a3c12f": {
+      "source": "https://proceedings.mlr.press/v306/li26jj.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26jj/li26jj.pdf",
+      "sha256": "8496dfe139cf6791a2ec4f80783e92d08cacbfab9a061428e4d50f2f1e77485e",
+      "gaps": [
+        13
+      ],
+      "restored_pages": {
+        "13": 23
+      },
+      "unassigned": []
+    },
+    "L248c13f19e": {
+      "source": "https://aclanthology.org/2025.acl-long.665/",
+      "pdf": "https://aclanthology.org/2025.acl-long.665.pdf",
+      "sha256": "be53306fa5d705e011f65a6d9c19b4419a40f87a81b797bfe567f65884a51f81",
+      "gaps": [
+        2
+      ],
+      "restored_pages": {
+        "2": 4
+      },
+      "unassigned": []
+    },
+    "L291f046e6b": {
+      "source": "https://proceedings.mlr.press/v306/van-breugel26a.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/van-breugel26a/van-breugel26a.pdf",
+      "sha256": "a24c7f8a6621a382f6b7bf77ab00618243d5984ff08d34d88fbd6b45b583e462",
+      "gaps": [
+        5
+      ],
+      "restored_pages": {
+        "5": 14
+      },
+      "unassigned": []
+    },
+    "L36ffaa76be": {
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/6111371a868af8dcfba0f96ad9e25ae3-Abstract-Conference.html",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2024/file/6111371a868af8dcfba0f96ad9e25ae3-Paper-Conference.pdf",
+      "sha256": "275425a5255aebaa0c6bd1e96cc73210d2efb797a996d5783d346da2747a8314",
+      "gaps": [
+        12
+      ],
+      "restored_pages": {
+        "12": 15
+      },
+      "unassigned": []
+    },
+    "L3bfd11828d": {
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c2f75bb334e1592a3da55589af75161a-Abstract-Conference.html",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/c2f75bb334e1592a3da55589af75161a-Paper-Conference.pdf",
+      "sha256": "26a8b0c6035ea90a1982d616132101c84ba0cc550d0290a00e48a389af519c44",
+      "gaps": [
+        2
+      ],
+      "restored_pages": {
+        "2": 5
+      },
+      "unassigned": []
+    },
+    "L3f3b0fe9b7": {
+      "source": "https://aclanthology.org/2026.acl-long.442/",
+      "pdf": "https://aclanthology.org/2026.acl-long.442.pdf",
+      "sha256": "29527f4ce0b747e68da98a29ec06bc3fd67c2ed6f10928d7e109ddde84a19117",
+      "gaps": [
+        8,
+        9
+      ],
+      "restored_pages": {
+        "8": 16,
+        "9": 17
+      },
+      "unassigned": []
+    },
+    "L451d55b9b5": {
+      "source": "https://aclanthology.org/2024.acl-long.525/",
+      "pdf": "https://aclanthology.org/2024.acl-long.525.pdf",
+      "sha256": "7b9d77a0455f77eb2e48b07d143e7fba2662d5dd4b9036262a573cefa1370f57",
+      "gaps": [
+        3,
+        4,
+        5
+      ],
+      "restored_pages": {
+        "3": 12,
+        "4": 14,
+        "5": 15
+      },
+      "unassigned": []
+    },
+    "L452c938fd2": {
+      "source": "https://doi.org/10.1109/ASE63991.2025.00154",
+      "pdf": "https://arxiv.org/pdf/2506.12728",
+      "sha256": "acd18e52297ecfc95211792b091a4e1e1cc40ebbb3f7464fede282c1f8917cc4",
+      "gaps": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "restored_pages": {
+        "1": 4,
+        "2": 4,
+        "3": 5,
+        "4": 6
+      },
+      "unassigned": []
+    },
+    "L468112c3e1": {
+      "source": "https://aclanthology.org/2026.acl-long.584/",
+      "pdf": "https://aclanthology.org/2026.acl-long.584.pdf",
+      "sha256": "f226078662745d4c450fdb3fd1b5dd6f32326da7b99bff52752b96d232dbdf3f",
+      "gaps": [
+        11,
+        12,
+        13
+      ],
+      "restored_pages": {
+        "11": 29,
+        "12": 30,
+        "13": 30
+      },
+      "unassigned": []
+    },
+    "L5464296837": {
+      "source": "https://proceedings.mlr.press/v306/zhang26hq.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26hq/zhang26hq.pdf",
+      "sha256": "23dff51b0855f256ace3637c29073f439663dbc5d716a83d1c3a4b9c99b58980",
+      "gaps": [
+        1
+      ],
+      "restored_pages": {
+        "1": 3
+      },
+      "unassigned": []
+    },
+    "L61e17877a7": {
+      "source": "https://openaccess.thecvf.com/content/ICCV2025/html/Fang_Creation-MMBench_Assessing_Context-Aware_Creative_Intelligence_in_MLLMs_ICCV_2025_paper.html",
+      "pdf": "https://arxiv.org/pdf/2503.14478",
+      "sha256": "d3bdb6c38d2bcc5cdd7099362084d3f56716d134a998cfa17d482da61c3c24de",
+      "gaps": [
+        31
+      ],
+      "restored_pages": {
+        "31": 32
+      },
+      "unassigned": []
+    },
+    "L65f40d83d3": {
+      "source": "https://aclanthology.org/2026.acl-long.1660/",
+      "pdf": "https://aclanthology.org/2026.acl-long.1660.pdf",
+      "sha256": "a6e377dc584a8e656267cba285abc0246fc7765733446e99b08faea22a057e6e",
+      "gaps": [
+        8,
+        9
+      ],
+      "restored_pages": {
+        "8": 14,
+        "9": 14
+      },
+      "unassigned": []
+    },
+    "L7892583959": {
+      "source": "https://proceedings.mlr.press/v306/schwinn26a.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/schwinn26a/schwinn26a.pdf",
+      "sha256": "fcd7ff80b9c3ca0793bcce598e0b586323e0c6f9e90a4643c33dc015d6933c91",
+      "gaps": [
+        17,
+        18
+      ],
+      "restored_pages": {
+        "17": 14,
+        "18": 15
+      },
+      "unassigned": []
+    },
+    "L7a0ca44a78": {
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/html/Huang_MoDES_Accelerating_Mixture-of-Experts_Multimodal_Large_Language_Models_via_Dynamic_Expert_CVPR_2026_paper.html",
+      "pdf": "https://arxiv.org/pdf/2511.15690",
+      "sha256": "1b9a4223e9e18b146102560e02fdebd8631b49de3ea582235f41ddc1dbc73c6b",
+      "gaps": [
+        7
+      ],
+      "restored_pages": {
+        "7": 8
+      },
+      "unassigned": []
+    },
+    "L7a7edc9234": {
+      "source": "https://doi.org/10.1109/ICSE55347.2025.00023",
+      "pdf": "https://arxiv.org/pdf/2404.01096",
+      "sha256": "13abf3af58a030fb2403d70c579a4f1bbb949a583339021f462a469b5eca5231",
+      "gaps": [
+        5,
+        7,
+        9
+      ],
+      "restored_pages": {
+        "5": 10,
+        "7": 12,
+        "9": 13
+      },
+      "unassigned": []
+    },
+    "L8027e766cf": {
+      "source": "https://proceedings.mlr.press/v235/fu24a.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/fu24a/fu24a.pdf",
+      "sha256": "b04a936f01543226ba4803a7316b4c10edea9840b0ea5aa684b926d81b4c0eb4",
+      "gaps": [
+        3
+      ],
+      "restored_pages": {
+        "3": 5
+      },
+      "unassigned": []
+    },
+    "L8121e56ff4": {
+      "source": "https://doi.org/10.1145/3770855.3817500",
+      "pdf": "https://arxiv.org/pdf/2602.18481",
+      "sha256": "209d52f22b625cff7a27b5842b7ba2a49b92b1889d6fe05ceda49195db4bb452",
+      "gaps": [
+        7,
+        9,
+        11,
+        13,
+        15,
+        17
+      ],
+      "restored_pages": {
+        "7": 13,
+        "9": 14,
+        "11": 15,
+        "13": 16,
+        "15": 17,
+        "17": 18
+      },
+      "unassigned": []
+    },
+    "L831a9e22a9": {
+      "source": "https://doi.org/10.1145/3770855.3818831",
+      "pdf": "https://arxiv.org/pdf/2411.06469",
+      "sha256": "164f109807dbb86ab126f8373f1abba30bd36ee0859e5b7ccbd0ccdaf620c31f",
+      "gaps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        22,
+        26
+      ],
+      "restored_pages": {
+        "6": 21,
+        "7": 22,
+        "8": 23,
+        "9": 24,
+        "10": 25,
+        "11": 26,
+        "12": 27,
+        "13": 28,
+        "14": 29,
+        "15": 30,
+        "16": 31,
+        "17": 32,
+        "18": 33,
+        "22": 34,
+        "26": 35
+      },
+      "unassigned": []
+    },
+    "L83fd226f70": {
+      "source": "https://doi.org/10.1145/3746027.3755433",
+      "pdf": "https://arxiv.org/pdf/2502.00425",
+      "sha256": "63517ca734991895d86e143971ec94b77ca573bc4831af1e130623c690cdbdfe",
+      "gaps": [
+        9
+      ],
+      "restored_pages": {
+        "9": 14
+      },
+      "unassigned": []
+    },
+    "L86443c2799": {
+      "source": "https://proceedings.mlr.press/v267/lin25n.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/lin25n/lin25n.pdf",
+      "sha256": "529cf0538cdf0e26d4a87e53870f4ecdca5448682d3ccaa1370db9b417cac450",
+      "gaps": [
+        1
+      ],
+      "restored_pages": {
+        "1": 1
+      },
+      "unassigned": []
+    },
+    "L88be8e8501": {
+      "source": "https://openaccess.thecvf.com/content/CVPR2024/html/Seyfioglu_Quilt-LLaVA_Visual_Instruction_Tuning_by_Extracting_Localized_Narratives_from_Open-Source_CVPR_2024_paper.html",
+      "pdf": "https://arxiv.org/pdf/2312.04746",
+      "sha256": "12b8a2959d441bc77e1612bbf6780ffb10e2a215263072a5ad1a65a2bbc8aa77",
+      "gaps": [
+        4
+      ],
+      "restored_pages": {},
+      "unassigned": [
+        4
+      ],
+      "note": "原件无单列图 4。第 13 页和第 28 页的两张图 18 均保留，第二张标作 18B。"
+    },
+    "L9e236afd19": {
+      "source": "https://doi.org/10.1109/ICSE55347.2025.00179",
+      "pdf": "https://arxiv.org/pdf/2411.07098",
+      "sha256": "4fba30897614934674a985799ff63429c9b0bec7e237ef4bc455f9ccc874c050",
+      "gaps": [
+        1
+      ],
+      "restored_pages": {
+        "1": 2
+      },
+      "unassigned": []
+    },
+    "L9eb957a467": {
+      "source": "https://aclanthology.org/2024.acl-long.478/",
+      "pdf": "https://aclanthology.org/2024.acl-long.478.pdf",
+      "sha256": "1cfa810debc1fe7d3b8d7e4cf37c5b89aa1498271de04c5d3fa8d30083345112",
+      "gaps": [
+        8
+      ],
+      "restored_pages": {
+        "8": 14
+      },
+      "unassigned": []
+    },
+    "Laa096b3890": {
+      "source": "https://neurips.cc/virtual/2026/poster/152692",
+      "pdf": "https://arxiv.org/pdf/2610.30206",
+      "sha256": "5c2381a031e9a3e402ad65e602c8e8ae53e0bafba8a4a1624542b89204bb8a82",
+      "gaps": [
+        5
+      ],
+      "restored_pages": {
+        "5": 7
+      },
+      "unassigned": []
+    },
+    "Laaf9833d59": {
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/e32ad85fa27be4a9868d55703f01323e-Abstract-Conference.html",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2024/file/e32ad85fa27be4a9868d55703f01323e-Paper-Conference.pdf",
+      "sha256": "fa2e5751cf92ce42f2ceb7fe0a9fc077bb76f52ac6a49c713146dd9b19e22cd9",
+      "gaps": [
+        3
+      ],
+      "restored_pages": {
+        "3": 7
+      },
+      "unassigned": []
+    },
+    "Lacf80d4915": {
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/34e586d914b2ff6d67354cf829500168-Abstract-Conference.html",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/34e586d914b2ff6d67354cf829500168-Paper-Conference.pdf",
+      "sha256": "776c6729490c1042400daf3b8a79050ef0d3691fc3057281a2b4d77a00c829a1",
+      "gaps": [
+        8,
+        10
+      ],
+      "restored_pages": {
+        "8": 22,
+        "10": 28
+      },
+      "unassigned": []
+    },
+    "Lb87d5161d7": {
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/html/Hao_RAP_Retrieval-Augmented_Personalization_for_Multimodal_Large_Language_Models_CVPR_2025_paper.html",
+      "pdf": "https://arxiv.org/pdf/2410.13360",
+      "sha256": "b0f834821ac12528d7a07925ba4e3b8d06e8cd9ebb4cef8cd15cae93b230c6fd",
+      "gaps": [
+        4
+      ],
+      "restored_pages": {
+        "4": 7
+      },
+      "unassigned": []
+    },
+    "Lb93d0e2984": {
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/387982dbf23d9975c7fc45813dd3dabc-Abstract-Conference.html",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/387982dbf23d9975c7fc45813dd3dabc-Paper-Conference.pdf",
+      "sha256": "b70f2574d48ad23929b477644fb8ce9aa0ad8ac030401b6d109c69a96f027690",
+      "gaps": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        19,
+        20,
+        21
+      ],
+      "restored_pages": {
+        "3": 3,
+        "7": 4,
+        "19": 35
+      },
+      "unassigned": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        20,
+        21
+      ],
+      "note": "第 3、4、35 页使用组图上方的 3、7、19 三个编号。其余八个编号没有独立题注，保留整组。"
+    },
+    "Lc0a978e811": {
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/39918",
+      "pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/39918/43879",
+      "sha256": "5da51d11e6586d6ba30a78b6d3b53e7e67d2692ca415aac88e3f44eb34a0c3a9",
+      "gaps": [
+        4
+      ],
+      "restored_pages": {
+        "4": 7
+      },
+      "unassigned": []
+    },
+    "Lc675a599a7": {
+      "source": "https://doi.org/10.1145/3832286",
+      "pdf": "https://arxiv.org/pdf/2603.03683",
+      "sha256": "2097b019b4b497284c39a94e4b4889074cca47b7720d56149bd08a3f6e4d7ace",
+      "gaps": [
+        1
+      ],
+      "restored_pages": {
+        "1": 3
+      },
+      "unassigned": []
+    },
+    "Ld1b5b66e79": {
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Dr._Seg_Revisiting_GRPO_Training_for_Visual_Large_Language_Models_CVPR_2026_paper.html",
+      "pdf": "https://arxiv.org/pdf/2603.00152",
+      "sha256": "34bb02b8571bec85e8abcd3b462d6f1a68f47c596caab6df9c1ccbe6e2dd44d5",
+      "gaps": [
+        2
+      ],
+      "restored_pages": {
+        "2": 3
+      },
+      "unassigned": []
+    },
+    "Ld52e759fe9": {
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/fffe5a7804c40465ef2432386850c2c7-Abstract-Conference.html",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2024/file/fffe5a7804c40465ef2432386850c2c7-Paper-Conference.pdf",
+      "sha256": "22c37f37596fb7d20a741908c5fbadf5bbf9a05df3ca7fa1fb73ee06c278b417",
+      "gaps": [
+        5
+      ],
+      "restored_pages": {
+        "5": 19
+      },
+      "unassigned": []
+    },
+    "Le1f111b624": {
+      "source": "https://proceedings.mlr.press/v235/jin24b.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/jin24b/jin24b.pdf",
+      "sha256": "cbeb0513803e4e7aea1469ccfb7e7fe04db9e6eaab0b4e46c330f2057103ca40",
+      "gaps": [
+        9
+      ],
+      "restored_pages": {
+        "9": 14
+      },
+      "unassigned": []
+    },
+    "Le46335f879": {
+      "source": "https://doi.org/10.1145/3711896.3737273",
+      "pdf": "https://arxiv.org/pdf/2504.14904",
+      "sha256": "8104fad912a8ff02974c1fc8d02f89bffe7465691a4423d92805a1ecb4ca4cf8",
+      "gaps": [
+        1
+      ],
+      "restored_pages": {
+        "1": 2
+      },
+      "unassigned": []
+    },
+    "Leb242a6af1": {
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/html/Chaubey_MoD-DPO_Towards_Mitigating_Cross-modal_Hallucinations_in_Omni_LLMs_using_Modality_CVPR_2026_paper.html",
+      "pdf": "https://arxiv.org/pdf/2603.03192",
+      "sha256": "d58c3a3bc758d09cc7222de372cbfaa73a19c41082ea0f7d92c1f55babe4f630",
+      "gaps": [
+        1,
+        8
+      ],
+      "restored_pages": {
+        "1": 1,
+        "8": 14
+      },
+      "unassigned": []
+    },
+    "Lec7d0df778": {
+      "source": "https://doi.org/10.1145/3770855.3819001",
+      "pdf": "https://arxiv.org/pdf/2605.29966",
+      "sha256": "f62ead2eb63a3436213061e19c0f500b694c68799ac79b18478ece26544f02df",
+      "gaps": [
+        6
+      ],
+      "restored_pages": {
+        "6": 8
+      },
+      "unassigned": []
+    }
+  }
+}

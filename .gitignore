@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+dist*/
+release/
+/media/
+logs/
+tmp/
+cache/
+data/
+review/
+.env
+.venv/
+*.part
+node_modules/

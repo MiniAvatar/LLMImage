@@ -1,0 +1,49 @@
+{
+  "L49776adabc": {
+    "title": "TACO: Token-Aware Context Optimization for Structured OpenStreetMap Query Generation",
+    "doi": "10.1145/3837126",
+    "venue": "SIGMOD",
+    "year": 2027,
+    "authors": [
+      "Zhuoyue Wan",
+      "Wentao Hu",
+      "Hwanhee Kim",
+      "Chen Jason Zhang",
+      "Shuaimin Li",
+      "Yuanfeng Song",
+      "Ming Deng",
+      "Xiao-Yong Wei",
+      "Raymond Chi-Wing Wong"
+    ],
+    "author": "Zhuoyue Wan",
+    "author_page": "https://wanzhuoyue.com/",
+    "repo": "https://wanzhuoyue.com/demos/taco/",
+    "artwork": "https://wanzhuoyue.com/images/TACO_github.png",
+    "acquired": "2026-12-29T22:13:35+00:00",
+    "sha256": "282a1d17d2583a949b9c498c5fa2ebf8b5403180246bf72ec15efe62885a7519",
+    "pixels": [
+      2400,
+      1126
+    ],
+    "alias": "TACO",
+    "tasks": [
+      "response",
+      "rag",
+      "code",
+      "applications"
+    ],
+    "term": "Large Language Models",
+    "kind": "pipeline",
+    "form": "flow",
+    "main": true,
+    "score": 78.0,
+    "credit": [
+      "© OpenStreetMap contributors",
+      "https://www.openstreetmap.org/copyright"
+    ],
+    "caption": "作者图 · TACO 从候选池中挑选符合词元预算的示例，用它们引导大语言模型生成 OverpassQL 查询，并在 OpenStreetMap 上显示执行结果。",
+    "compose": "画面分成左右两栏。左上放用户请求和预算，向下展开虚线候选池，三行示例分别标出成本。让选中项从底部折向右上，依次经过浅蓝色查询框、执行步骤与结果图。使用我提供的合法素材表示输出，按原始来源要求保留署名。",
+    "webp": "0fb1ccc537a9343e2716e459607804275c8d1ad45c9878494f5c2818d6a2ac1d",
+    "thumbnail": "96701d278c14e15b8bcc3e0a777a9d9d3827570deca67dea4d6d23fb2f7ce97c"
+  }
+}

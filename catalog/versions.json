@@ -1,0 +1,126 @@
+[
+  {
+    "primary": "Ld43229225a",
+    "source": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/62ab1c2cb4b03e717005479efb211841-Abstract-Conference.html",
+    "alternate": {
+      "title": "RBF++: Quantifying and Optimizing Reasoning Boundaries Across Measurable and Unmeasurable Capabilities for Chain-of-Thought Reasoning",
+      "venue": "TPAMI",
+      "year": 2026,
+      "source": "https://doi.org/10.1109/TPAMI.2026.3708251",
+      "doi": "10.1109/TPAMI.2026.3708251",
+      "id": "Laca891b2de"
+    },
+    "shared_authors": 5
+  },
+  {
+    "primary": "L2f600ae660",
+    "source": "https://www.jmlr.org/papers/v27/25-2137.html",
+    "alternate": {
+      "title": "Discovery of the Hidden World with Large Language Models",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/b99a07486702417d3b1bd64ec2cf74ad-Abstract-Conference.html",
+      "id": "Le924df9e1b"
+    },
+    "shared_authors": 7
+  },
+  {
+    "primary": "Le7aee9b0a4",
+    "source": "https://doi.org/10.1109/TPAMI.2026.3697976",
+    "alternate": {
+      "title": "Precise Localization of Memories: A Fine-grained Neuron-level Knowledge Editing Technique for LLMs",
+      "venue": "ICLR",
+      "year": 2025,
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/01db36a646c07c64dd39a92b4eceb417-Abstract-Conference.html",
+      "id": "Lfec0403abf"
+    },
+    "shared_authors": 6,
+    "comparison": {
+      "pdf": "https://opanhw.github.io/fine-unified-editing/static/pdfs/manuscript.pdf",
+      "sha256": "6ff6d600e62d9d8146094262b4fada4f5f0a7bad42179b923b0d5f5906e891a7",
+      "page": 2,
+      "reference": 36,
+      "reference_page": 13
+    }
+  },
+  {
+    "primary": "Lf8c039d27f",
+    "source": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/4fd96b997454b5b02698595df70fccaf-Abstract-Conference.html",
+    "alternate": {
+      "id": "L20cf504576",
+      "title": "Test-Time Computing for Referring Multimodal Large Language Models",
+      "venue": "IJCV",
+      "year": 2026,
+      "source": "https://doi.org/10.1007/s11263-026-03100-x",
+      "doi": "10.1007/s11263-026-03100-x"
+    },
+    "shared_authors": 4,
+    "comparison": {
+      "project": "https://github.com/mrwu-mac/ControlMLLM",
+      "date": "2025-05-26",
+      "pdf": "https://arxiv.org/pdf/2602.19505",
+      "sha256": "4df4cbce48a2bffd7f2aff8900c06517457fe391aa334ba808055851af3a2fe0",
+      "matching_figures": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "primary": "L39b6cac86b",
+    "source": "https://doi.org/10.1109/tcad.2026.3673493",
+    "alternate": {
+      "title": "AnalogCoder: Analog Circuit Design via Training-Free Code Generation",
+      "venue": "AAAI",
+      "year": 2025,
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/32016",
+      "doi": "10.1609/aaai.v39i1.32016",
+      "id": "L342c6303ef"
+    },
+    "shared_authors": 7,
+    "comparison": {
+      "project": "https://github.com/laiyao1/AnalogCoder",
+      "pdf": "https://arxiv.org/pdf/2508.02518",
+      "sha256": "c5668bb88e8bf347da98fe03eb814ae5eced1c82760ecac101d7612092bb223e",
+      "page": 2,
+      "reference": 28,
+      "reference_page": 12,
+      "matching_figures": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    }
+  }
+]

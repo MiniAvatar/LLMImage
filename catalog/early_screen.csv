@@ -1,0 +1,31 @@
+﻿venue,number,title,status,arxiv,verified_at,programme
+ICDE,15,REAL: A Reasoning-Enhanced Graph Framework for Long-Term Memory Management of LLMs,dated public manuscript and confirmed year,2606.10694,https://zwt233.github.io/publications/,https://icde2027.github.io/accepted-papers.html
+ICDE,16,TRACE: State-Aware Query Processing over Temporal Evidence Graphs for Conversational Data,dated public manuscript and confirmed year,2607.00339,https://morin.wang/,https://icde2027.github.io/accepted-papers.html
+ICDE,25,"Cost-Effective Numerical QA over Semi-Structured Table: Structuring, Resolution, Planning",dated public manuscript and confirmed year,2610.07749,https://arxiv.org/abs/2610.07749v1,https://icde2027.github.io/accepted-papers.html
+ICDE,26,EvoRAG: Making KG-based RAG Automatically Evolve through Feedback Backpropagation,dated public manuscript and confirmed year,2604.15676,https://arxiv.org/abs/2604.15676v2,https://icde2027.github.io/accepted-papers.html
+ICDE,31,Hypergraph-Enhanced Evidence Selection for Long-Context Multimodal Document QA,dated public manuscript and confirmed year,2610.35542,https://arxiv.org/abs/2610.35542v2,https://icde2027.github.io/accepted-papers.html
+ICDE,33,MetaCypher: Catalog-Grounded Structure Selection for Text-to-Cypher,"pending version, topic or year",,,https://icde2027.github.io/accepted-papers.html
+ICDE,35,SLO-Driven Dual-Budget Scheduling for Cache-Enabled RAG Serving,pending manuscript,,https://xinzhang.me/,https://icde2027.github.io/accepted-papers.html
+ICDE,48,RDL-Bench: A Benchmark for Task-Aware Question Answering over Relational Databases,dated public manuscript and confirmed year,2610.21382,https://arxiv.org/abs/2610.21382v1,https://icde2027.github.io/accepted-papers.html
+ICDE,53,Certis: Risk-Certified Fact Insertion for Knowledge Graph Construction,"pending version, topic or year",,,https://icde2027.github.io/accepted-papers.html
+ICDE,58,HERA: A Heterogeneous Partitioning Framework for OLAP Replicas via LLM–Driven Agents,pending manuscript,,https://deke.ruc.edu.cn/kytd/zzry/e9d9df3003d34d6d8731f3b53d20624f.htm,https://icde2027.github.io/accepted-papers.html
+ICDE,63,DeLoG: Enhancing Citation Faithfulness Through Document-to-Fact contribution relation Modeling,"pending version, topic or year",,,https://icde2027.github.io/accepted-papers.html
+ICDE,65,OneRetrieval: Unifying Multi-Branch E-commerce Retrieval with an Editable Generative Model,"pending version, topic or year",2606.13533,,https://icde2027.github.io/accepted-papers.html
+ICDE,68,Category-Anchored Large Language Models for Next POI Recommendation,dated public manuscript and confirmed year,2610.39518,https://arxiv.org/abs/2610.39518v1,https://icde2027.github.io/accepted-papers.html
+ICDE,69,AMAZe: A Multi-Agent Zero-shot Index Advisor for Relational Databases,"pending version, topic or year",2508.16044,,https://icde2027.github.io/accepted-papers.html
+ICDE,74,Evolving from Lessons: Skill-Augmented Table Graph Reasoning for Operation-wise Table Question Answering,dated public manuscript and confirmed year,2607.22633,https://arxiv.org/abs/2607.22633v2,https://icde2027.github.io/accepted-papers.html
+ICDE,76,TrajRetrieve: Structured Segment Retrieval from Agent Trajectories,"pending version, topic or year",,,https://icde2027.github.io/accepted-papers.html
+ICDE,88,CITBench: A Comprehensive Benchmark for Interactive Tabular Data Processing with LLMs,dated public manuscript and confirmed year,2608.00018,https://zwt233.github.io/publications/,https://icde2027.github.io/accepted-papers.html
+ICDE,92,TCC-RAG: Temporal Causal Chain–Guided RAG for Temporal Knowledge Graph Question Answering,dated public manuscript and confirmed year,2610.38366,https://arxiv.org/abs/2610.38366v2,https://icde2027.github.io/accepted-papers.html
+ICDE,93,"[Experiment, Analysis, and Benchmark] SemQueryBench: A Benchmark for Diagnosing Cross-Database Text-to-SQL Transfer",pending manuscript,,https://cuibinpku.github.io/papers.html,https://icde2027.github.io/accepted-papers.html
+ICDE,98,Bridging the Gap: Enabling Natural Language Queries for NoSQL Databases through Text-to-NoSQL Translation,dated public manuscript and confirmed year,2502.11201,https://www.cse.ust.hk/~raywong/,https://icde2027.github.io/accepted-papers.html
+ICDE,100,XOver: Execution-Calibrated Exemplar Contextualization for Multilingual Text-to-OverpassQL on OpenStreetMap,pending manuscript,,https://www.cse.ust.hk/~raywong/,https://icde2027.github.io/accepted-papers.html
+ICDE,103,AdaptiveIMI: Efficient KV Cache Management for Long-Context LLM Inference with Limited GPU Resources,"pending version, topic or year",,,https://icde2027.github.io/accepted-papers.html
+ICDE,106,LYNX: Analytical Program Synthesis via Grounding and Closed-Loop Refinement,"pending version, topic or year",2610.14777,,https://icde2027.github.io/accepted-papers.html
+ICDE,108,Text-to-RLS: Towards Constraint-Anchored Row-Level Security in Natural Language Database Interfaces,pending manuscript,,https://www.cse.ust.hk/~raywong/,https://icde2027.github.io/accepted-papers.html
+ICDE,109,Beyond Majority Voting: Hint-guided SQL Selection with LLM,pending manuscript,,https://researchportal.hkust.edu.hk/en/publications/beyond-majority-voting-hint-guided-sql-selection-with-llm/,https://icde2027.github.io/accepted-papers.html
+ICDE,111,Complex Task Assignment in Spatial Crowdsourcing via LLM-Guided Learning,pending manuscript,,https://zzudb.github.io/pages/mypublications/,https://icde2027.github.io/accepted-papers.html
+ICDE,112,GRASP-SQL: Graph-Aware Rationale Alignment and Structural Patching for Efficient Text-to-SQL,"pending version, topic or year",,,https://icde2027.github.io/accepted-papers.html
+ICDE,120,DHH-SQL: Dynamic Schema Linking via Heterogeneous Hypergraph for Text-to-SQL,"pending version, topic or year",,,https://icde2027.github.io/accepted-papers.html
+ICDE,122,Breaking the Noise Cascade: A Tri-Stage Denoising Retrieval Framework for Robust GraphRAG,pending manuscript,,https://yfsong00.github.io/smallhammer.github.io/,https://icde2027.github.io/accepted-papers.html
+ICDE,124,Covering the Unseen: Information Demand Coverage Optimization for Retrieval-Augmented Generation,dated public manuscript and confirmed year,2606.29328,https://zhangbingxue.com/,https://icde2027.github.io/accepted-papers.html

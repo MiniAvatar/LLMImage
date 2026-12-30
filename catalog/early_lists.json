@@ -1,0 +1,26 @@
+[
+  {
+    "venue": "ICDE",
+    "year": 2027,
+    "directory": "https://icde2027.github.io/accepted-papers.html",
+    "scanned": 127,
+    "sha256": "b404a7aa343a3a30f808e1302292f010ff684b3eb896b2af38dd845a99b3f96a",
+    "track": "Research",
+    "verified": {
+      "15": "Lb9b2989620",
+      "16": "Ldd8c8d663b",
+      "25": "L54b5cb3159",
+      "26": "L4a7d14504e",
+      "31": "Ld4cad48689",
+      "48": "Lef7949c5c0",
+      "68": "La276f2aafe",
+      "74": "Lf91abd612d",
+      "88": "La90815b481",
+      "92": "Ld009b27ab7",
+      "98": "L74dfd831a5",
+      "124": "La3ffe2632e"
+    },
+    "unconfirmed": 18,
+    "previous": "https://icde2026.github.io/accepted-papers.html"
+  }
+]

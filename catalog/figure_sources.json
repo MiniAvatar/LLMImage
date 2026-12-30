@@ -1,0 +1,92 @@
+{
+  "Lf94b3bf33b-F30": {
+    "sha256": "a4f0e3da2bf8a2b1e07bf532250d1050109239fde958e88bdfd17e78d2070f18",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/mayilvahanan25a/mayilvahanan25a.pdf",
+    "page": 27,
+    "note": "原图色标为模型大小（Size），下方图注写的是上下文长度。"
+  },
+  "Lf94b3bf33b-F31": {
+    "sha256": "a4f0e3da2bf8a2b1e07bf532250d1050109239fde958e88bdfd17e78d2070f18",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/mayilvahanan25a/mayilvahanan25a.pdf",
+    "page": 27,
+    "note": "原图色标为上下文长度（Context Length），下方图注写的是优化器设置。"
+  },
+  "Lf94b3bf33b-F32": {
+    "sha256": "a4f0e3da2bf8a2b1e07bf532250d1050109239fde958e88bdfd17e78d2070f18",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/mayilvahanan25a/mayilvahanan25a.pdf",
+    "page": 28,
+    "note": "原图色标为上下文长度（Context Length），下方图注写的是模型大小。"
+  },
+  "Lf94b3bf33b-F33": {
+    "sha256": "a4f0e3da2bf8a2b1e07bf532250d1050109239fde958e88bdfd17e78d2070f18",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/mayilvahanan25a/mayilvahanan25a.pdf",
+    "page": 28,
+    "note": "原图图例列出优化器等训练设置，下方图注写的是上下文长度。"
+  },
+  "Le59848fbb5-F23": {
+    "sha256": "a3d55032c17725760f2a9f15dabeb8f1bb3615065953fb1631782cac0ab6ef90",
+    "pdf": "https://proceedings.iclr.cc/paper_files/paper/2024/file/2d04d97593c8c33d415337f408ed0e1b-Paper-Conference.pdf",
+    "page": 54,
+    "note": "原图标题标为 Private，下方图注写的是 public test cases only。"
+  },
+  "Le59848fbb5-F25": {
+    "sha256": "a3d55032c17725760f2a9f15dabeb8f1bb3615065953fb1631782cac0ab6ef90",
+    "pdf": "https://proceedings.iclr.cc/paper_files/paper/2024/file/2d04d97593c8c33d415337f408ed0e1b-Paper-Conference.pdf",
+    "page": 55,
+    "note": "原图标题标为 Private，下方图注写的是 public test cases only。"
+  },
+  "L431c3c366f-F9": {
+    "sha256": "9f29b3a50c0216290610204d73495df63cb6c21a3921fc7914f8cd7ab671d4e8",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25az/li25az.pdf",
+    "page": 18,
+    "note": "原图标题为 Mixtral 8×7B，下方图注写的是 Mixtral-8×22B。"
+  },
+  "Lbc0c2a4e92-F5": {
+    "sha256": "f67aacb2bd96db0e88d37570e75046164c1867d52a66a379b5d8336129e7a8d3",
+    "pdf": "https://arxiv.org/pdf/2606.08454",
+    "page": 32,
+    "note": "原页下缘遮住横轴。这里向下扩展了显示范围，坐标与题注均取自同一页。"
+  },
+  "Lf8294da69f-F32": {
+    "sha256": "87732141a3c1d87d18e0be88ed289859e9157bc1f3d9e143bd1ab8c6a756364f",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/cho26h/cho26h.pdf",
+    "page": 42,
+    "note": "原图横轴分别为 correlation、coefficient 和 correlation。图注写的是 frequency，与下一页图 33 的图注正文相同。"
+  },
+  "Lf8294da69f-F34": {
+    "sha256": "87732141a3c1d87d18e0be88ed289859e9157bc1f3d9e143bd1ab8c6a756364f",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/cho26h/cho26h.pdf",
+    "page": 44,
+    "note": "原图横轴分别为 correlation、coefficient 和 correlation。图注写的是 frequency，与下一页图 35 的图注正文相同。"
+  },
+  "L92012002c8-F5": {
+    "sha256": "fc5a6326b2d3c2fbedbb49709688b607fdab237d04da4fafdacf744631b4ef16",
+    "pdf": "https://aclanthology.org/2025.acl-long.594.pdf",
+    "page": 15,
+    "note": "原题注写作 72.2%。按同一题注的计数，30,809 ÷ 43,652 约为 70.6%。"
+  },
+  "L4256153aea-F7": {
+    "sha256": "7908661c40093a69681f541efc79155f0b38f665792bdacd0715c428f0226ebd",
+    "pdf": "https://arxiv.org/pdf/2402.11903",
+    "page": 16,
+    "note": "原稿中部分公式被横条遮挡。"
+  },
+  "Lee60610a45-F10": {
+    "sha256": "c6cfccb57fc2cc678e1f69ff5ade131e05d4128feb5c574dc9ef9d528f0b1815",
+    "pdf": "https://arxiv.org/pdf/2511.02779",
+    "page": 27,
+    "note": "图内左右两列为 Billiards 和 Trailer Cubes Missing。原题注沿用了图 9 的 Puzzle 和 Trailer Cubes Count。"
+  },
+  "L88be8e8501-F18": {
+    "sha256": "12b8a2959d441bc77e1612bbf6780ffb10e2a215263072a5ad1a65a2bbc8aa77",
+    "pdf": "https://arxiv.org/pdf/2312.04746",
+    "page": 13,
+    "note": "第 13 页和第 28 页各有一张图 18。第 28 页的指令列表在图库中标为 18B。"
+  },
+  "L88be8e8501-F18B": {
+    "sha256": "12b8a2959d441bc77e1612bbf6780ffb10e2a215263072a5ad1a65a2bbc8aa77",
+    "pdf": "https://arxiv.org/pdf/2312.04746",
+    "page": 28,
+    "note": "原文标为图 18。为区分第 13 页的同号样例，此处加后缀 B。"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "L1e6512b5d6": {
+    "source": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/12b18a15dcd73e1991e9959a94375fab-Abstract-Datasets_and_Benchmarks_Track.html",
+    "sha256": "a3ed8e91d611a335727cc82f6b08ceb63e4e2f237138c7b429330e11d8734b08",
+    "pdf_title": "PrivAuditor: Benchmarking Privacy Vulnerabilities in LLM Adaptation Techniques",
+    "matches": 7
+  },
+  "L27859f0f77": {
+    "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/cdcfd67988fea858bb22317497105053-Abstract-Conference.html",
+    "sha256": "a501545bac653938bec868812a3d7e2a88e58813272928467292a308e1db3b9c",
+    "pdf_title": "Two Experts Are All You Need for Steering Thinking: Reinforcing Reasoning in MoE Models Without Additional Training",
+    "matches": 15
+  },
+  "L5360dd5f9a": {
+    "source": "https://aclanthology.org/2025.acl-long.465/",
+    "sha256": "8ca96e48304e02b6d1327abb4090df2e1698328af6a851e3db19f67b01d159cd",
+    "pdf_title": "Boosting Long-Context Management via Query-Guided Activation Refilling",
+    "matches": 5
+  },
+  "L631f25214c": {
+    "source": "https://neurips.cc/virtual/2026/poster/138963",
+    "sha256": "9df98c378e61f1322bfef1922da6a52644552c2afb3e878792a0520e74aec9e2",
+    "pdf_title": "TwinRouterBench: Generating Training Data and Evaluating LLM Routers in Agent Workflows",
+    "matches": 15
+  },
+  "La67e0f9d06": {
+    "source": "https://doi.org/10.1016/j.ijhcs.2026.103740",
+    "sha256": "606b84ba5a4c74976762b5319d2ac633e4ca85142845abe89267d135e92cc5a5",
+    "pdf_title": "When Trust Collides: Decoding Human-LLM Cooperation Dynamics through the Prisoner’s Dilemma",
+    "matches": 4
+  },
+  "Le4db2f5e39": {
+    "source": "https://aclanthology.org/2024.acl-short.13/",
+    "sha256": "fa3a4ac056d1d69e45c5305a9a5be1c34eb1c0bf341f533ffe9f6e410f06d3be",
+    "pdf_title": "IEPILE: Unearthing Large-Scale Schema-Based Information Extraction Corpus",
+    "matches": 7
+  },
+  "L5a9e4f692d": {
+    "source": "https://doi.org/10.1109/TPAMI.2024.3523675",
+    "sha256": "c561dc4940ecdc3aa0e8bcf184b7e1051d4ddc2fd104b78f83c97f5fdda25320",
+    "pdf_title": "JM3D & JM3D-LLM: Elevating 3D Understanding with Joint Multi-modal Cues",
+    "matches": 6
+  },
+  "L413d990e1f": {
+    "source": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/b0d4b9d3dc41b36cad1d36ddd27858ab-Abstract-Conference.html",
+    "sha256": "d8896202c98e5afe8c1ff5dd883cdc43cd4d69ea14a6e69e62aa94c52506becb",
+    "pdf_title": "Self-Contradictory Hallucinations of LLMs: Evaluation, Detection and Mitigation",
+    "matches": 4
+  },
+  "Leceee433fc": {
+    "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1a93178950e92fd2e7b7448f7d68fd7d-Abstract-Datasets_and_Benchmarks_Track.html",
+    "sha256": "b02c90aa575fd1d09f10c75cec943c4867059f3c0a21e20e85411acbb977e3e6",
+    "pdf_title": "Benchmarking Retrieval-Augmented Multimodal Generation for Document Question Answering",
+    "matches": 5
+  },
+  "Lb89c1cebc4": {
+    "source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2aca4acf8af2a649baaefb633c26a75f-Abstract-Conference.html",
+    "sha256": "2d9f3efde8b9554ecf497a314e2aa9e1eb9d450c7327f2199d42a15d9acf75dd",
+    "pdf_title": "PrismAudio: Decomposed Chain-of-Thoughts and Multi-dimensional Rewards for Video-to-Audio Generation",
+    "matches": 9
+  },
+  "L48277f373b": {
+    "source": "https://doi.org/10.1145/3797276",
+    "sha256": "9a2f18de49fe0be9de801ad87740a1635bf9010f3de9c96c4ed46c15354bb52c",
+    "pdf_title": "From Code to Courtroom: LLMs as the New Software Judges",
+    "matches": 8,
+    "metadata": "https://arxiv.org/abs/2510.24367"
+  },
+  "Lbdbd12e34c": {
+    "source": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a2e3b4132ab2e0b7a21e6e75da7f91a9-Abstract-Conference.html",
+    "sha256": "c0a28c8a23458350e0afdfcf28781dc4897507600492c2773b6a4ba25eb66cd1",
+    "pdf_title": "Min-K%++: Improved Baseline for Detecting Pre-Training Data from Large Language Models",
+    "matches": 7,
+    "metadata": "https://zjysteven.github.io/mink-plus-plus/"
+  },
+  "Led9e316611": {
+    "source": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/1cded4f97cf5f01a284c574110b7e3b9-Abstract-Conference.html",
+    "sha256": "e755f8abfec54e313593b2fd1270d677fa3721c427d9b5b7675ec1175e72e27f",
+    "pdf_title": "Forewarned is Forearmed: Leveraging LLMs for Data Synthesis Through Failure-Inducing Exploration",
+    "matches": 9
+  }
+}
