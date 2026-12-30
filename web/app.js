@@ -214,13 +214,24 @@ async function textParts(term){
   return matches
 }
 async function gallery(epoch){
-  const rows=await loadPapers()
-  if(epoch!==revision)return []
   const {venue:source,task,year,q}=state
+  const terms=queryTerms(q)
+  const keys=terms.filter(term=>term.length>=3&&!term.includes('fig')&&!/^\d+$/.test(term)&&!categoryText.some(s=>s.includes(term)))
+  const first=keys[0]
+  const [rows,head]=await Promise.all([loadPapers(),first&&shard('q/'+bucket(first)).then(data=>{
+    if(epoch===revision&&!loadedPapers&&!source&&!task&&!year&&terms.length===1){
+      const hits=data['-'+first]?.[1]
+      if(hits?.length){
+        const index=Math.floor(hits[0]/cfg.block)
+        if(!cardBlocks.has(index))shard('g/'+index).catch(()=>{})
+      }
+    }
+    return data
+  })])
+  if(epoch!==revision)return []
   let wanted=rows.filter(p=>(!source||p.venue===source)&&(!task||p.tasks.includes(task))&&(!year||String(p.year)===year))
-  for(const term of queryTerms(q)){
-    if(term.length<3||term.includes('fig')||/^\d+$/.test(term)||categoryText.some(s=>s.includes(term)))continue
-    const tokens=await shard('q/'+bucket(term))
+  for(const term of keys){
+    const tokens=term===first?head:await shard('q/'+bucket(term))
     if(epoch!==revision)return []
     if(!tokens['-'+term]){
       const possible=await textParts(term)
