@@ -18,6 +18,11 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
 const servers=[]
 const rangeOK=!process.argv.includes('--no-range')
 const rules="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"
+const metadata=path.join(dir,'_headers')
+const headersText=fs.existsSync(metadata)?fs.readFileSync(metadata,'utf8'):''
+const scripts=headersText.match(/script-src 'self'([^;\r\n]*)/)?.[1]||''
+const hashes=scripts.match(/'sha256-[A-Za-z0-9+/]{43}='/g)||[]
+const indexRules=hashes.length?rules+"; script-src 'self' "+hashes.join(' '):rules
 function serve(req,res){
   const stop=status=>{
     const headers={'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}
@@ -42,7 +47,7 @@ function serve(req,res){
     const etag='"'+st.size.toString(16)+'-'+Math.round(st.mtimeMs).toString(16)+'"'
     const headers={'Content-Type':types[ext],'Content-Length':st.size,'Cache-Control':ext==='.html'?'no-cache':'public,max-age=31536000,immutable','Referrer-Policy':'no-referrer','X-Content-Type-Options':'nosniff','ETag':etag}
     if(ext!=='.webp')headers.Vary='Accept-Encoding'
-    if(ext==='.html')headers['Content-Security-Policy']=rules
+    if(ext==='.html')headers['Content-Security-Policy']=key==='index.html'?indexRules:rules
     if(gz)headers['Content-Encoding']='gzip'
     if(req.headers['if-none-match']===etag)return res.writeHead(304,headers).end()
     let range

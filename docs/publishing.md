@@ -74,8 +74,21 @@ python tools/verify.py ../pages --decode
 
 每个发布版本保存在独立目录。回退时将站点目录切回上一个通过校验的完整版本，保留旧版本中的所有资源。建议使用新目录构建分包，避免旧文件占用文件数量额度。
 
+## 手机首屏
+
+先核验 `pages/`，再运行以下命令。首页会带上交互脚本和前三张精选图，宽屏需要的其他缩略图并行加载。
+
+```sh
+python tools/pages_entry.py pages dist-deploy
+node tools/serve.cjs dist-deploy 18947
+```
+
+预览后只发布 `dist-deploy/`。在同一磁盘上使用新目录，原版和部署版通过硬链接共用静态资源。只有 `index.html` 和 `_headers` 独立生成，请一起发布并保留脚本哈希。离线包仍使用原版。
+
 ## English
 
 For the [GitHub release](https://github.com/MiniAvatar/LLMImage/releases/latest), extract all `LLMImage-offline-*.zip` files into one folder and open `site/index.html`. Run `python build.py --demo` to build the examples shipped with the source. To rebuild the full site with a matching media directory, run `python build.py --from-site ../site --dest dist --compress`.
 
 The packed edition needs an HTTP server. Use the commands above to build it or restore the bundles from the supplied plan. Serve their bytes unchanged. Deploy the generated site directory alone. Keep each verified release intact so the document root can be switched back as a single operation.
+
+For a faster mobile start, run `python tools/pages_entry.py pages dist-deploy` after verification. Preview the new directory and deploy `dist-deploy/` with its updated HTML and CSP headers together. Use a fresh directory on the same volume. Both copies share unchanged files through hard links.
