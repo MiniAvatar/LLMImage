@@ -85,6 +85,8 @@ node tools/serve.cjs dist-deploy 18947
 
 预览后只发布 `dist-deploy/`。在同一磁盘上使用新目录，原版和部署版通过硬链接共用静态资源。只有 `index.html` 和 `_headers` 独立生成，请一起发布并保留脚本哈希。离线包仍使用原版。
 
+浏览器可直接复用首页 5 分钟。接下来 1 小时内再次访问时，可先显示缓存页面并在后台检查更新。切换版本时保留上版的索引和脚本。
+
 ## English
 
 For the [GitHub release](https://github.com/MiniAvatar/LLMImage/releases/latest), extract all `LLMImage-offline-*.zip` files into one folder and open `site/index.html`. Run `python build.py --demo` to build the examples shipped with the source. To rebuild the full site with a matching media directory, run `python build.py --from-site ../site --dest dist --compress`.
@@ -92,3 +94,5 @@ For the [GitHub release](https://github.com/MiniAvatar/LLMImage/releases/latest)
 The packed edition needs an HTTP server. Use the commands above to build it or restore the bundles from the supplied plan. Serve their bytes unchanged. Deploy the generated site directory alone. Keep each verified release intact so the document root can be switched back as a single operation.
 
 For a faster mobile start, run `python tools/pages_entry.py pages dist-deploy` after verification. Preview the new directory and deploy `dist-deploy/` with its updated HTML and CSP headers together. Use a fresh directory on the same volume. Both copies share unchanged files through hard links.
+
+Browsers can reuse the entry page for five minutes, then show it while checking for updates for up to an hour. Keep the previous scripts and indexes available during deployment.

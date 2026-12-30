@@ -34,6 +34,10 @@ def render(folder):
     if html.count(tag[0]) != 1 or html.count("</body>") != 1 or headers.count(token(code)) != 1:
         raise ValueError("Unexpected page format")
     html = html.replace(tag[0], "").replace("</body>", "<script>" + code + "</script>\n</body>")
+    cache = "public, max-age=300, stale-while-revalidate=3600"
+    for route in ("/", "/index.html"):
+        prefix = route + "\n  Cache-Control: "
+        headers = headers.replace(prefix + "no-cache", prefix + cache)
     return {"index.html": html, "_headers": headers}
 
 
